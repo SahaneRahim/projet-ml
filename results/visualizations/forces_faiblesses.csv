@@ -1,0 +1,26 @@
+Modèle,Forces,Faiblesses,Meilleur pour
+Régression Logistique,"• Rapide
+• Interprétable
+• Bonnes probabilités","• Assume linéarité
+• Sensible aux outliers
+• Limité",Baseline rapide
+Arbres de Décision,"• Très interprétable
+• Capture non-linéarités
+• Pas de normalisation","• Overfitting facile
+• Instable
+• Variance élevée",Exploration/Compréhension
+Random Forest,"• Très performant
+• Robuste
+• Feature importance","• Boîte noire
+• Lent à entraîner
+• Mémoire++",Production générale
+Gradient Boosting,"• Excellent F1-Score
+• Gère bien déséquilibre
+• Performant","• Lent
+• Hyperparamètres complexes
+• Boîte noire",Performance maximale
+Réseau de Neurones,"• Capture patterns complexes
+• Flexible
+• Scalable","• Boîte noire totale
+• Besoin beaucoup de données
+• Long",Très grandes données

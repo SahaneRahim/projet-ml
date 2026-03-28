@@ -1,0 +1,6 @@
+Modèle,Précision,Rappel,F1-Score,Accuracy,AUC-ROC
+Régression Logistique ⭐,1.0,1.0,1.0,1.0,1.0
+Arbres de Décision ⭐,1.0,1.0,1.0,1.0,1.0
+Random Forest,1.0,1.0,1.0,1.0,1.0
+Gradient Boosting,1.0,1.0,1.0,1.0,1.0
+Réseau de Neurones ⭐,1.0,1.0,1.0,1.0,0.0

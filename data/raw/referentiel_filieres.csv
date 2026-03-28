@@ -1,0 +1,32 @@
+cursus,departement,code_dept,filiere,code_filiere,duree_annees,nb_semestres
+Ingénieur,Génie Informatique & Télécommunications,GIT,Réseaux et Télécommunications,RT,5,10
+Ingénieur,Génie Informatique & Télécommunications,GIT,Génie Logiciel,GL,5,10
+Ingénieur,Génie Informatique & Télécommunications,GIT,Sécurité des Systèmes d'informations,SSI,5,10
+Ingénieur,Génie Informatique & Télécommunications,GIT,Management des Systèmes d'Informations,MSI,5,10
+Ingénieur,Génie Électrique et Systèmes Intelligents,GESI,Ingénierie de l'Énergie Électrique,IEE,5,10
+Ingénieur,Génie Électrique et Systèmes Intelligents,GESI,Ingénierie des Systèmes Automatisés,ISA,5,10
+Ingénieur,"Génie de la Qualité Hygiène, Sécurité et Environnement Industriel",QHSEI,Qualité et Normalisation,QN,5,10
+Ingénieur,"Génie de la Qualité Hygiène, Sécurité et Environnement Industriel",QHSEI,Hygiène Industrielle,HI,5,10
+Ingénieur,"Génie de la Qualité Hygiène, Sécurité et Environnement Industriel",QHSEI,Sécurité Industrielle,SI,5,10
+Ingénieur,"Génie de la Qualité Hygiène, Sécurité et Environnement Industriel",QHSEI,Environnement Industriel,EI,5,10
+Ingénieur,Génie Automobile et Mécatronique,GAM,Ingénierie des Systèmes Mécatroniques,ISM,5,10
+Ingénieur,Génie Automobile et Mécatronique,GAM,Ingénierie Automobile,IA,5,10
+Ingénieur,Génie Maritime et Portuaire,GMP,Ingénierie des Opérations-Capitaine de Pêche,IO-CP,5,10
+Ingénieur,Génie Maritime et Portuaire,GMP,Electromécanique Navale,EN,5,10
+Ingénieur,Génie des Procédés,GPR,Chimie Industrielle,CI,5,10
+Ingénieur,Génie des Procédés,GPR,Bioprocédés Industriels,BI,5,10
+Ingénieur,Génie des Procédés,GPR,Génie Pharmaceutique,GP,5,10
+Ingénieur,Génie Énergétique,GE,Ingénierie de la Production et de la Maitrise de l'Energie,IPME,5,10
+Ingénieur,Génie Énergétique,GE,Génie Frigorifique et Climatique,GFC,5,10
+Ingénieur,Génie Mécanique,GM,Construction Mécanique et Productique,CMP,5,10
+Ingénieur,Génie Mécanique,GM,Construction Métallique et Tuyauterie,CMT,5,10
+Ingénieur,Génie Physique,GP,"Capteurs, Instrumentations et Mesures",CIM,5,10
+Ingénieur,Génie Physique,GP,Technologies Biomédicales,TB,5,10
+Ingénieur,Génie Civil,GCI,Bâtiments et Constructions Industrielles,BCI,5,10
+Ingénieur,Génie Civil,GCI,Travaux Publics et Ouvrages,TPO,5,10
+Sciences Ingénieur,Sciences de l'Ingénieur,SCI,Chimie Industrielle et Bioprocédés Industriels,CIBI,7,14
+Sciences Ingénieur,Sciences de l'Ingénieur,SCI,"Électronique, Électrotechnique, Automatisme et Télécommunications",EEAT,7,14
+Sciences Ingénieur,Sciences de l'Ingénieur,SCI,Énergie,ENERGIE,7,14
+Sciences Ingénieur,Sciences de l'Ingénieur,SCI,"Géophysique, Eau et Environnement",GEE,7,14
+Sciences Ingénieur,Sciences de l'Ingénieur,SCI,Mécanique et Matériaux,MM,7,14
+Sciences Ingénieur,Sciences de l'Ingénieur,SCI,Sciences des Données et Intelligence Artificielle,SDIA,7,14

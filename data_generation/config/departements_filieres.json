@@ -1,0 +1,105 @@
+{
+  "cursus_ingenieur": {
+    "duree_annees": 5,
+    "nb_semestres": 10,
+    "departements": [
+      {
+        "nom": "Génie Informatique & Télécommunications",
+        "code": "GIT",
+        "filieres": [
+          {"nom": "Réseaux et Télécommunications", "code": "RT"},
+          {"nom": "Génie Logiciel", "code": "GL"},
+          {"nom": "Sécurité des Systèmes d'informations", "code": "SSI"},
+          {"nom": "Management des Systèmes d'Informations", "code": "MSI"}
+        ]
+      },
+      {
+        "nom": "Génie Électrique et Systèmes Intelligents",
+        "code": "GESI",
+        "filieres": [
+          {"nom": "Ingénierie de l'Énergie Électrique", "code": "IEE"},
+          {"nom": "Ingénierie des Systèmes Automatisés", "code": "ISA"}
+        ]
+      },
+      {
+        "nom": "Génie de la Qualité Hygiène, Sécurité et Environnement Industriel",
+        "code": "QHSEI",
+        "filieres": [
+          {"nom": "Qualité et Normalisation", "code": "QN"},
+          {"nom": "Hygiène Industrielle", "code": "HI"},
+          {"nom": "Sécurité Industrielle", "code": "SI"},
+          {"nom": "Environnement Industriel", "code": "EI"}
+        ]
+      },
+      {
+        "nom": "Génie Automobile et Mécatronique",
+        "code": "GAM",
+        "filieres": [
+          {"nom": "Ingénierie des Systèmes Mécatroniques", "code": "ISM"},
+          {"nom": "Ingénierie Automobile", "code": "IA"}
+        ]
+      },
+      {
+        "nom": "Génie Maritime et Portuaire",
+        "code": "GMP",
+        "filieres": [
+          {"nom": "Ingénierie des Opérations-Capitaine de Pêche", "code": "IO-CP"},
+          {"nom": "Electromécanique Navale", "code": "EN"}
+        ]
+      },
+      {
+        "nom": "Génie des Procédés",
+        "code": "GPR",
+        "filieres": [
+          {"nom": "Chimie Industrielle", "code": "CI"},
+          {"nom": "Bioprocédés Industriels", "code": "BI"},
+          {"nom": "Génie Pharmaceutique", "code": "GP"}
+        ]
+      },
+      {
+        "nom": "Génie Énergétique",
+        "code": "GE",
+        "filieres": [
+          {"nom": "Ingénierie de la Production et de la Maitrise de l'Energie", "code": "IPME"},
+          {"nom": "Génie Frigorifique et Climatique", "code": "GFC"}
+        ]
+      },
+      {
+        "nom": "Génie Mécanique",
+        "code": "GM",
+        "filieres": [
+          {"nom": "Construction Mécanique et Productique", "code": "CMP"},
+          {"nom": "Construction Métallique et Tuyauterie", "code": "CMT"}
+        ]
+      },
+      {
+        "nom": "Génie Physique",
+        "code": "GP",
+        "filieres": [
+          {"nom": "Capteurs, Instrumentations et Mesures", "code": "CIM"},
+          {"nom": "Technologies Biomédicales", "code": "TB"}
+        ]
+      },
+      {
+        "nom": "Génie Civil",
+        "code": "GCI",
+        "filieres": [
+          {"nom": "Bâtiments et Constructions Industrielles", "code": "BCI"},
+          {"nom": "Travaux Publics et Ouvrages", "code": "TPO"}
+        ]
+      }
+    ]
+  },
+  "cursus_sciences_ingenieur": {
+    "duree_annees": 7,
+    "nb_semestres": 14,
+    "filieres": [
+      {"nom": "Chimie Industrielle et Bioprocédés Industriels", "code": "CIBI"},
+      {"nom": "Électronique, Électrotechnique, Automatisme et Télécommunications", "code": "EEAT"},
+      {"nom": "Énergie", "code": "ENERGIE"},
+      {"nom": "Géophysique, Eau et Environnement", "code": "GEE"},
+      {"nom": "Mécanique et Matériaux", "code": "MM"},
+      {"nom": "Sciences des Données et Intelligence Artificielle", "code": "SDIA"}
+    ]
+  }
+}

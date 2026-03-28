@@ -1,0 +1,126 @@
+{
+  "annees_academiques": [
+    "2019-2020",
+    "2020-2021", 
+    "2021-2022",
+    "2022-2023",
+    "2023-2024"
+  ],
+  "profils_etudiants": {
+    "excellent": {
+      "proportion": 0.15,
+      "notes_min": 14,
+      "notes_max": 18,
+      "presence_min": 85,
+      "presence_max": 95,
+      "participation_projets": "Très active",
+      "description": "Excellents étudiants avec de très bonnes notes et assiduité"
+    },
+    "bon": {
+      "proportion": 0.35,
+      "notes_min": 12,
+      "notes_max": 14,
+      "presence_min": 75,
+      "presence_max": 85,
+      "participation_projets": "Active",
+      "description": "Bons étudiants avec notes au-dessus de la moyenne"
+    },
+    "moyen": {
+      "proportion": 0.30,
+      "notes_min": 10,
+      "notes_max": 12,
+      "presence_min": 65,
+      "presence_max": 75,
+      "participation_projets": "Moyenne",
+      "description": "Étudiants moyens qui passent mais sans plus"
+    },
+    "difficulte_assidu": {
+      "proportion": 0.10,
+      "notes_min": 8,
+      "notes_max": 10,
+      "presence_min": 80,
+      "presence_max": 90,
+      "participation_projets": "Active",
+      "description": "Étudiants assidus mais en difficulté académique"
+    },
+    "reussite_absent": {
+      "proportion": 0.05,
+      "notes_min": 12,
+      "notes_max": 15,
+      "presence_min": 50,
+      "presence_max": 65,
+      "participation_projets": "Moyenne",
+      "description": "Étudiants qui réussissent malgré une faible présence"
+    },
+    "echec": {
+      "proportion": 0.05,
+      "notes_min": 5,
+      "notes_max": 8,
+      "presence_min": 40,
+      "presence_max": 60,
+      "participation_projets": "Faible",
+      "description": "Étudiants en échec"
+    }
+  },
+  "criteres_reussite": {
+    "moyenne_min_passage": 10.0,
+    "nb_max_dettes": 2,
+    "compensation": false,
+    "credits_min_niveau_1": 25,
+    "credits_min_autres_niveaux": 28
+  },
+  "stages": {
+    "ouvrier": {
+      "niveaux": [1, 2],
+      "duree_semaines": 4,
+      "periode": "Juillet-Août"
+    },
+    "agent_maitrise": {
+      "niveaux": [3, 4],
+      "duree_semaines": 8,
+      "periode": "Juillet-Août"
+    },
+    "pre_ingenieur": {
+      "niveaux": [5],
+      "duree_semaines": 12,
+      "periode": "Juillet-Septembre"
+    }
+  },
+  "projets_tutores": {
+    "niveau_2_semestre_4": {
+      "titre_type": "Résolution de problème en ingénierie",
+      "nb_membres_min": 3,
+      "nb_membres_max": 5
+    },
+    "niveau_3_semestre_6": {
+      "titre_type": "Projet spécialisé selon filière",
+      "nb_membres_min": 2,
+      "nb_membres_max": 4
+    }
+  },
+  "effectifs": {
+    "niveau_1_min": 30,
+    "niveau_1_max": 60,
+    "taux_attrition": {
+      "1_vers_2": 0.12,
+      "2_vers_3": 0.07,
+      "3_vers_4": 0.05,
+      "4_vers_5": 0.03
+    }
+  },
+  "infrastructures": {
+    "nb_amphis": {"min": 5, "max": 8},
+    "capacite_amphi": {"min": 150, "max": 300},
+    "nb_salles_cours": {"min": 30, "max": 50},
+    "capacite_salle_cours": {"min": 40, "max": 80},
+    "nb_labs_par_dept": {"min": 2, "max": 5},
+    "capacite_lab": {"min": 20, "max": 40}
+  },
+  "encadrement": {
+    "ratio_etudiants_encadreurs_min": 15,
+    "ratio_etudiants_encadreurs_max": 25,
+    "heures_max_semestre_maitre_conf": 120,
+    "heures_max_semestre_prof": 100,
+    "heures_max_semestre_assistant": 150
+  }
+}

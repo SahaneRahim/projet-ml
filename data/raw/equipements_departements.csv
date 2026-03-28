@@ -1,0 +1,31 @@
+departement,type_equipement,quantite,etat,annee_acquisition,valeur_unitaire_fcfa
+GIT,Ordinateurs,150,Bon,2023,800000
+GIT,Serveurs,8,Bon,2021,2500000
+GIT,Switches réseau,25,Neuf,2023,350000
+GIT,Routeurs,20,Bon,2018,500000
+GESI,Oscilloscopes,30,Bon,2020,450000
+GESI,Multimètres,50,Bon,2022,50000
+GESI,Alimentations,40,Moyen,2021,150000
+GESI,Automates,15,Moyen,2020,800000
+GCI,Théodolites,10,Moyen,2020,600000
+GCI,Niveaux optiques,15,Bon,2021,300000
+GCI,Presses hydrauliques,5,Neuf,2019,1500000
+GPR,Réacteurs chimiques,8,Moyen,2020,2000000
+GPR,Spectromètres,5,Bon,2018,3000000
+GPR,Chromatographes,6,Bon,2023,2500000
+GM,Tours à métaux,6,Moyen,2021,3000000
+GM,Fraiseuses,5,Bon,2018,3500000
+GM,Soudeuses,10,Bon,2018,500000
+GP,Microscopes,20,Bon,2023,800000
+GP,Capteurs divers,100,Moyen,2022,50000
+GP,Équipement biomédical,12,Moyen,2018,1200000
+GE,Pompes à chaleur,5,Bon,2020,1500000
+GE,Systèmes frigorifiques,8,Moyen,2020,2000000
+GE,Chaudières,4,Moyen,2023,3000000
+GAM,Simulateurs auto,3,Moyen,2021,5000000
+GAM,Moteurs d'étude,15,Bon,2021,800000
+GAM,Systèmes mécatroniques,10,Moyen,2021,1200000
+GMP,Simulateurs navigation,2,Bon,2023,8000000
+GMP,Équipement marine,20,Neuf,2018,500000
+QHSEI,Équipements sécurité,50,Bon,2023,200000
+QHSEI,Analyseurs environnement,15,Bon,2023,800000

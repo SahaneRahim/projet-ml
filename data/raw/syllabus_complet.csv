@@ -1,0 +1,759 @@
+cursus,niveau,semestre,code_matiere,nom_matiere,credits,type,departement_specialise
+Ingénieur,1,1,EPDTCO1012,Algebre generale,4,Tronc Commun,NA
+Ingénieur,1,1,EPDTCO1211,Electrostatique-Magnetostatique,4,Tronc Commun,NA
+Ingénieur,1,1,EPDTCO1412,Droit et entreprise,3,Tronc Commun,NA
+Ingénieur,1,1,EPDTCO1212,Chimie pour ingenieur 1,4,Tronc Commun,NA
+Ingénieur,1,1,EPDTCO1312,Introduction a l'algorithmique,4,Tronc Commun,NA
+Ingénieur,1,1,EPDTCO1513,Communication et medias,2,Tronc Commun,NA
+Ingénieur,1,1,EPDTCO1011,Analyse reelle 1,4,Tronc Commun,NA
+Ingénieur,1,1,EPDTCO1111,Mécanique du point,4,Tronc Commun,NA
+Ingénieur,1,1,EPDTCO1112,Optique géometrique et ondulatoire,3,Tronc Commun,NA
+Ingénieur,1,1,EPDTCO1311,Géometrie descriptive,3,Tronc Commun,NA
+Ingénieur,1,1,EPDTCO1411,Ethique et morale,2,Tronc Commun,NA
+Ingénieur,1,1,EPDTCO1512,Langue française 1,2,Tronc Commun,NA
+Ingénieur,1,1,EPDTCO1511,Langue anglaise 1,2,Tronc Commun,NA
+Ingénieur,1,2,EPDTCO1421,Travaux pratique 1,3,Tronc Commun,NA
+Ingénieur,1,2,EPDTCO1221,Chimie pour ingenieur 2,4,Tronc Commun,NA
+Ingénieur,1,2,EPDTCO1321,Matériaux 1,4,Tronc Commun,NA
+Ingénieur,1,2,EPDTCO1222,Electrocinetique,4,Tronc Commun,NA
+Ingénieur,1,2,EPDTCO1021,Analyse reelle 2,4,Tronc Commun,NA
+Ingénieur,1,2,EPDTCO1121,Probabilites et statistique,4,Tronc Commun,NA
+Ingénieur,1,2,EPDTCO1323,Initiation fabrication,3,Tronc Commun,NA
+Ingénieur,1,2,EPDTCO1521,Economie generale,2,Tronc Commun,NA
+Ingénieur,1,2,EPDTCO1122,Introduction programmation,4,Tronc Commun,NA
+Ingénieur,1,2,EPDTCO1322,Mécanique appliquée,4,Tronc Commun,NA
+Ingénieur,1,2,EPDTCO1422,Dessin technique,3,Tronc Commun,NA
+Ingénieur,1,2,EPDTCO1522,Education civique,2,Tronc Commun,NA
+Ingénieur,1,2,EPDTCO1022,Algebre lineaire,4,Tronc Commun,NA
+Ingénieur,2,3,EPDESB2532,Education civique et sportive,2,Tronc Commun,NA
+Ingénieur,2,3,EPDESB2332,Matériaux 2,4,Tronc Commun,NA
+Ingénieur,2,3,EPDESB2432,Bases de Données,4,Tronc Commun,NA
+Ingénieur,2,3,EPDESB2232,Electromagnétisme,4,Tronc Commun,NA
+Ingénieur,2,3,EPDESB2131,Mécanique du solide,4,Tronc Commun,NA
+Ingénieur,2,3,EPDESB2433,Analyse des Données,3,Tronc Commun,NA
+Ingénieur,2,3,EPDESB2431,Techniques de Programmation,4,Tronc Commun,NA
+Ingénieur,2,3,EPDESB2132,Thermodynamiques,4,Tronc Commun,NA
+Ingénieur,2,3,EPDESB2531,Sociologie et innovation,2,Tronc Commun,NA
+Ingénieur,2,3,EPDESB2032,Algèbre Linéaire 2,4,Tronc Commun,NA
+Ingénieur,2,3,EPDESB2031,Séries,3,Tronc Commun,NA
+Ingénieur,2,3,EPDESB2231,Chimie pour Ingénieur 2,4,Tronc Commun,NA
+Ingénieur,2,3,EPDESB2331,DAO,3,Tronc Commun,NA
+Ingénieur,2,4,EPDESB2441,Travaux Pratique,3,Tronc Commun,NA
+Ingénieur,2,4,EPDESB2241,Outils Calcul Scientifique,3,Tronc Commun,NA
+Ingénieur,2,4,EPDESB2142,Électronique de base,4,Tronc Commun,NA
+Ingénieur,2,4,EPDESB2442,Projet Tutoré,4,Tronc Commun,NA
+Ingénieur,2,4,EPDESB2041,Fonctions plusieurs variables,4,Tronc Commun,NA
+Ingénieur,2,4,EPDESB2141,Mécanique vibratoire,3,Tronc Commun,NA
+Ingénieur,2,4,EPDESB2343,Langue française 2,2,Tronc Commun,NA
+Ingénieur,2,4,EPDESB2342,Langue anglaise 2,2,Tronc Commun,NA
+Ingénieur,2,4,EPDESB2341,Comptabilité gestion,3,Tronc Commun,NA
+Ingénieur,2,4,EPDESB2042,Algèbre multilinéaire,4,Tronc Commun,NA
+Ingénieur,2,4,EPDESB2242,Fabrication multi-technique,3,Tronc Commun,NA
+Sciences Ingénieur,1,1,EPDTCO1012,Algebre generale,4,Tronc Commun,NA
+Sciences Ingénieur,1,1,EPDTCO1211,Electrostatique-Magnetostatique,4,Tronc Commun,NA
+Sciences Ingénieur,1,1,EPDTCO1412,Droit et entreprise,3,Tronc Commun,NA
+Sciences Ingénieur,1,1,EPDTCO1212,Chimie pour ingenieur 1,4,Tronc Commun,NA
+Sciences Ingénieur,1,1,EPDTCO1312,Introduction a l'algorithmique,4,Tronc Commun,NA
+Sciences Ingénieur,1,1,EPDTCO1513,Communication et medias,2,Tronc Commun,NA
+Sciences Ingénieur,1,1,EPDTCO1011,Analyse reelle 1,4,Tronc Commun,NA
+Sciences Ingénieur,1,1,EPDTCO1111,Mécanique du point,4,Tronc Commun,NA
+Sciences Ingénieur,1,1,EPDTCO1112,Optique géometrique et ondulatoire,3,Tronc Commun,NA
+Sciences Ingénieur,1,1,EPDTCO1311,Géometrie descriptive,3,Tronc Commun,NA
+Sciences Ingénieur,1,1,EPDTCO1411,Ethique et morale,2,Tronc Commun,NA
+Sciences Ingénieur,1,1,EPDTCO1512,Langue française 1,2,Tronc Commun,NA
+Sciences Ingénieur,1,1,EPDTCO1511,Langue anglaise 1,2,Tronc Commun,NA
+Sciences Ingénieur,1,2,EPDTCO1421,Travaux pratique 1,3,Tronc Commun,NA
+Sciences Ingénieur,1,2,EPDTCO1221,Chimie pour ingenieur 2,4,Tronc Commun,NA
+Sciences Ingénieur,1,2,EPDTCO1321,Matériaux 1,4,Tronc Commun,NA
+Sciences Ingénieur,1,2,EPDTCO1222,Electrocinetique,4,Tronc Commun,NA
+Sciences Ingénieur,1,2,EPDTCO1021,Analyse reelle 2,4,Tronc Commun,NA
+Sciences Ingénieur,1,2,EPDTCO1121,Probabilites et statistique,4,Tronc Commun,NA
+Sciences Ingénieur,1,2,EPDTCO1323,Initiation fabrication,3,Tronc Commun,NA
+Sciences Ingénieur,1,2,EPDTCO1521,Economie generale,2,Tronc Commun,NA
+Sciences Ingénieur,1,2,EPDTCO1122,Introduction programmation,4,Tronc Commun,NA
+Sciences Ingénieur,1,2,EPDTCO1322,Mécanique appliquée,4,Tronc Commun,NA
+Sciences Ingénieur,1,2,EPDTCO1422,Dessin technique,3,Tronc Commun,NA
+Sciences Ingénieur,1,2,EPDTCO1522,Education civique,2,Tronc Commun,NA
+Sciences Ingénieur,1,2,EPDTCO1022,Algebre lineaire,4,Tronc Commun,NA
+Sciences Ingénieur,2,3,EPDESB2532,Education civique et sportive,2,Tronc Commun,NA
+Sciences Ingénieur,2,3,EPDESB2332,Matériaux 2,4,Tronc Commun,NA
+Sciences Ingénieur,2,3,EPDESB2432,Bases de Données,4,Tronc Commun,NA
+Sciences Ingénieur,2,3,EPDESB2232,Electromagnétisme,4,Tronc Commun,NA
+Sciences Ingénieur,2,3,EPDESB2131,Mécanique du solide,4,Tronc Commun,NA
+Sciences Ingénieur,2,3,EPDESB2433,Analyse des Données,3,Tronc Commun,NA
+Sciences Ingénieur,2,3,EPDESB2431,Techniques de Programmation,4,Tronc Commun,NA
+Sciences Ingénieur,2,3,EPDESB2132,Thermodynamiques,4,Tronc Commun,NA
+Sciences Ingénieur,2,3,EPDESB2531,Sociologie et innovation,2,Tronc Commun,NA
+Sciences Ingénieur,2,3,EPDESB2032,Algèbre Linéaire 2,4,Tronc Commun,NA
+Sciences Ingénieur,2,3,EPDESB2031,Séries,3,Tronc Commun,NA
+Sciences Ingénieur,2,3,EPDESB2231,Chimie pour Ingénieur 2,4,Tronc Commun,NA
+Sciences Ingénieur,2,3,EPDESB2331,DAO,3,Tronc Commun,NA
+Sciences Ingénieur,2,4,EPDESB2441,Travaux Pratique,3,Tronc Commun,NA
+Sciences Ingénieur,2,4,EPDESB2241,Outils Calcul Scientifique,3,Tronc Commun,NA
+Sciences Ingénieur,2,4,EPDESB2142,Électronique de base,4,Tronc Commun,NA
+Sciences Ingénieur,2,4,EPDESB2442,Projet Tutoré,4,Tronc Commun,NA
+Sciences Ingénieur,2,4,EPDESB2041,Fonctions plusieurs variables,4,Tronc Commun,NA
+Sciences Ingénieur,2,4,EPDESB2141,Mécanique vibratoire,3,Tronc Commun,NA
+Sciences Ingénieur,2,4,EPDESB2343,Langue française 2,2,Tronc Commun,NA
+Sciences Ingénieur,2,4,EPDESB2342,Langue anglaise 2,2,Tronc Commun,NA
+Sciences Ingénieur,2,4,EPDESB2341,Comptabilité gestion,3,Tronc Commun,NA
+Sciences Ingénieur,2,4,EPDESB2042,Algèbre multilinéaire,4,Tronc Commun,NA
+Sciences Ingénieur,2,4,EPDESB2242,Fabrication multi-technique,3,Tronc Commun,NA
+Ingénieur,3,1,GIT3101,Optimisation GIT 1,4,Spécialité,GIT
+Ingénieur,3,1,GIT3102,Instrumentation GIT 2,4,Spécialité,GIT
+Ingénieur,3,1,GIT3103,Systèmes GIT 3,2,Spécialité,GIT
+Ingénieur,3,1,GIT3104,Optimisation GIT 4,2,Spécialité,GIT
+Ingénieur,3,1,GIT3105,Projet professionnel GIT 5,4,Spécialité,GIT
+Ingénieur,3,1,GIT3106,Systèmes GIT 6,2,Spécialité,GIT
+Ingénieur,3,1,GIT3107,Technologie avancée GIT 7,2,Spécialité,GIT
+Ingénieur,3,1,GIT3108,Gestion GIT 8,4,Spécialité,GIT
+Ingénieur,3,1,GIT3109,Simulation GIT 9,2,Spécialité,GIT
+Ingénieur,3,1,GIT3110,Simulation GIT 10,2,Spécialité,GIT
+Ingénieur,3,1,GIT3111,Contrôle qualité GIT 11,4,Spécialité,GIT
+Ingénieur,3,1,GIT3112,Fondamentaux GIT 12,3,Spécialité,GIT
+Ingénieur,3,2,GIT3201,Maintenance GIT 1,4,Spécialité,GIT
+Ingénieur,3,2,GIT3202,Simulation GIT 2,2,Spécialité,GIT
+Ingénieur,3,2,GIT3203,Systèmes GIT 3,3,Spécialité,GIT
+Ingénieur,3,2,GIT3204,Projet professionnel GIT 4,3,Spécialité,GIT
+Ingénieur,3,2,GIT3205,Systèmes GIT 5,4,Spécialité,GIT
+Ingénieur,3,2,GIT3206,Normes et standards GIT 6,4,Spécialité,GIT
+Ingénieur,3,2,GIT3207,Normes et standards GIT 7,2,Spécialité,GIT
+Ingénieur,3,2,GIT3208,Innovation GIT 8,2,Spécialité,GIT
+Ingénieur,3,2,GIT3209,Technologie avancée GIT 9,4,Spécialité,GIT
+Ingénieur,3,2,GIT3210,Maintenance GIT 10,3,Spécialité,GIT
+Ingénieur,3,2,GIT3211,Projet professionnel GIT 11,2,Spécialité,GIT
+Ingénieur,3,2,GIT3212,Simulation GIT 12,3,Spécialité,GIT
+Ingénieur,4,1,GIT4101,Pratique professionnelle GIT 1,4,Spécialité,GIT
+Ingénieur,4,1,GIT4102,Fondamentaux GIT 2,2,Spécialité,GIT
+Ingénieur,4,1,GIT4103,Pratique professionnelle GIT 3,3,Spécialité,GIT
+Ingénieur,4,1,GIT4104,Gestion GIT 4,4,Spécialité,GIT
+Ingénieur,4,1,GIT4105,Projet professionnel GIT 5,3,Spécialité,GIT
+Ingénieur,4,1,GIT4106,Technologie avancée GIT 6,2,Spécialité,GIT
+Ingénieur,4,1,GIT4107,Technologie avancée GIT 7,4,Spécialité,GIT
+Ingénieur,4,1,GIT4108,Projet professionnel GIT 8,3,Spécialité,GIT
+Ingénieur,4,1,GIT4109,Pratique professionnelle GIT 9,4,Spécialité,GIT
+Ingénieur,4,1,GIT4110,Simulation GIT 10,4,Spécialité,GIT
+Ingénieur,4,1,GIT4111,Pratique professionnelle GIT 11,2,Spécialité,GIT
+Ingénieur,4,1,GIT4112,Contrôle qualité GIT 12,4,Spécialité,GIT
+Ingénieur,4,2,GIT4201,Pratique professionnelle GIT 1,4,Spécialité,GIT
+Ingénieur,4,2,GIT4202,Simulation GIT 2,3,Spécialité,GIT
+Ingénieur,4,2,GIT4203,Contrôle qualité GIT 3,4,Spécialité,GIT
+Ingénieur,4,2,GIT4204,Contrôle qualité GIT 4,2,Spécialité,GIT
+Ingénieur,4,2,GIT4205,Normes et standards GIT 5,2,Spécialité,GIT
+Ingénieur,4,2,GIT4206,Fondamentaux GIT 6,3,Spécialité,GIT
+Ingénieur,4,2,GIT4207,Pratique professionnelle GIT 7,2,Spécialité,GIT
+Ingénieur,4,2,GIT4208,Systèmes GIT 8,2,Spécialité,GIT
+Ingénieur,4,2,GIT4209,Systèmes GIT 9,4,Spécialité,GIT
+Ingénieur,4,2,GIT4210,Optimisation GIT 10,4,Spécialité,GIT
+Ingénieur,4,2,GIT4211,Normes et standards GIT 11,2,Spécialité,GIT
+Ingénieur,5,1,GIT5101,Normes et standards GIT 1,2,Spécialité,GIT
+Ingénieur,5,1,GIT5102,Simulation GIT 2,4,Spécialité,GIT
+Ingénieur,5,1,GIT5103,Normes et standards GIT 3,3,Spécialité,GIT
+Ingénieur,5,1,GIT5104,Pratique professionnelle GIT 4,3,Spécialité,GIT
+Ingénieur,5,1,GIT5105,Simulation GIT 5,4,Spécialité,GIT
+Ingénieur,5,1,GIT5106,Optimisation GIT 6,4,Spécialité,GIT
+Ingénieur,5,1,GIT5107,Systèmes GIT 7,4,Spécialité,GIT
+Ingénieur,5,1,GIT5108,Systèmes GIT 8,2,Spécialité,GIT
+Ingénieur,5,1,GIT5109,Maintenance GIT 9,4,Spécialité,GIT
+Ingénieur,5,1,GIT5110,Normes et standards GIT 10,3,Spécialité,GIT
+Ingénieur,5,1,GIT5111,Maintenance GIT 11,2,Spécialité,GIT
+Ingénieur,5,2,GIT5201,Systèmes GIT 1,3,Spécialité,GIT
+Ingénieur,5,2,GIT5202,Normes et standards GIT 2,2,Spécialité,GIT
+Ingénieur,5,2,GIT5203,Contrôle qualité GIT 3,3,Spécialité,GIT
+Ingénieur,5,2,GIT5204,Instrumentation GIT 4,4,Spécialité,GIT
+Ingénieur,5,2,GIT5205,Contrôle qualité GIT 5,3,Spécialité,GIT
+Ingénieur,5,2,GIT5206,Contrôle qualité GIT 6,4,Spécialité,GIT
+Ingénieur,5,2,GIT5207,Normes et standards GIT 7,3,Spécialité,GIT
+Ingénieur,5,2,GIT5208,Gestion GIT 8,3,Spécialité,GIT
+Ingénieur,5,2,GIT5209,Maintenance GIT 9,4,Spécialité,GIT
+Ingénieur,5,2,GIT5210,Innovation GIT 10,4,Spécialité,GIT
+Ingénieur,5,2,GIT5211,Simulation GIT 11,2,Spécialité,GIT
+Ingénieur,3,1,GESI3101,Maintenance GESI 1,4,Spécialité,GESI
+Ingénieur,3,1,GESI3102,Innovation GESI 2,2,Spécialité,GESI
+Ingénieur,3,1,GESI3103,Fondamentaux GESI 3,3,Spécialité,GESI
+Ingénieur,3,1,GESI3104,Optimisation GESI 4,3,Spécialité,GESI
+Ingénieur,3,1,GESI3105,Projet professionnel GESI 5,3,Spécialité,GESI
+Ingénieur,3,1,GESI3106,Systèmes GESI 6,3,Spécialité,GESI
+Ingénieur,3,1,GESI3107,Pratique professionnelle GESI 7,2,Spécialité,GESI
+Ingénieur,3,1,GESI3108,Instrumentation GESI 8,4,Spécialité,GESI
+Ingénieur,3,1,GESI3109,Maintenance GESI 9,4,Spécialité,GESI
+Ingénieur,3,1,GESI3110,Optimisation GESI 10,3,Spécialité,GESI
+Ingénieur,3,1,GESI3111,Pratique professionnelle GESI 11,3,Spécialité,GESI
+Ingénieur,3,2,GESI3201,Fondamentaux GESI 1,3,Spécialité,GESI
+Ingénieur,3,2,GESI3202,Simulation GESI 2,3,Spécialité,GESI
+Ingénieur,3,2,GESI3203,Technologie avancée GESI 3,3,Spécialité,GESI
+Ingénieur,3,2,GESI3204,Instrumentation GESI 4,4,Spécialité,GESI
+Ingénieur,3,2,GESI3205,Fondamentaux GESI 5,3,Spécialité,GESI
+Ingénieur,3,2,GESI3206,Technologie avancée GESI 6,3,Spécialité,GESI
+Ingénieur,3,2,GESI3207,Gestion GESI 7,4,Spécialité,GESI
+Ingénieur,3,2,GESI3208,Fondamentaux GESI 8,2,Spécialité,GESI
+Ingénieur,3,2,GESI3209,Technologie avancée GESI 9,4,Spécialité,GESI
+Ingénieur,3,2,GESI3210,Maintenance GESI 10,4,Spécialité,GESI
+Ingénieur,4,1,GESI4101,Projet professionnel GESI 1,3,Spécialité,GESI
+Ingénieur,4,1,GESI4102,Pratique professionnelle GESI 2,2,Spécialité,GESI
+Ingénieur,4,1,GESI4103,Gestion GESI 3,3,Spécialité,GESI
+Ingénieur,4,1,GESI4104,Projet professionnel GESI 4,3,Spécialité,GESI
+Ingénieur,4,1,GESI4105,Gestion GESI 5,4,Spécialité,GESI
+Ingénieur,4,1,GESI4106,Fondamentaux GESI 6,4,Spécialité,GESI
+Ingénieur,4,1,GESI4107,Optimisation GESI 7,2,Spécialité,GESI
+Ingénieur,4,1,GESI4108,Contrôle qualité GESI 8,2,Spécialité,GESI
+Ingénieur,4,1,GESI4109,Simulation GESI 9,4,Spécialité,GESI
+Ingénieur,4,1,GESI4110,Systèmes GESI 10,4,Spécialité,GESI
+Ingénieur,4,1,GESI4111,Systèmes GESI 11,4,Spécialité,GESI
+Ingénieur,4,2,GESI4201,Fondamentaux GESI 1,2,Spécialité,GESI
+Ingénieur,4,2,GESI4202,Normes et standards GESI 2,3,Spécialité,GESI
+Ingénieur,4,2,GESI4203,Fondamentaux GESI 3,4,Spécialité,GESI
+Ingénieur,4,2,GESI4204,Innovation GESI 4,4,Spécialité,GESI
+Ingénieur,4,2,GESI4205,Normes et standards GESI 5,2,Spécialité,GESI
+Ingénieur,4,2,GESI4206,Maintenance GESI 6,4,Spécialité,GESI
+Ingénieur,4,2,GESI4207,Simulation GESI 7,3,Spécialité,GESI
+Ingénieur,4,2,GESI4208,Innovation GESI 8,2,Spécialité,GESI
+Ingénieur,4,2,GESI4209,Fondamentaux GESI 9,4,Spécialité,GESI
+Ingénieur,4,2,GESI4210,Simulation GESI 10,3,Spécialité,GESI
+Ingénieur,4,2,GESI4211,Optimisation GESI 11,4,Spécialité,GESI
+Ingénieur,4,2,GESI4212,Innovation GESI 12,2,Spécialité,GESI
+Ingénieur,5,1,GESI5101,Systèmes GESI 1,4,Spécialité,GESI
+Ingénieur,5,1,GESI5102,Gestion GESI 2,4,Spécialité,GESI
+Ingénieur,5,1,GESI5103,Pratique professionnelle GESI 3,4,Spécialité,GESI
+Ingénieur,5,1,GESI5104,Fondamentaux GESI 4,4,Spécialité,GESI
+Ingénieur,5,1,GESI5105,Gestion GESI 5,2,Spécialité,GESI
+Ingénieur,5,1,GESI5106,Systèmes GESI 6,4,Spécialité,GESI
+Ingénieur,5,1,GESI5107,Innovation GESI 7,3,Spécialité,GESI
+Ingénieur,5,1,GESI5108,Contrôle qualité GESI 8,4,Spécialité,GESI
+Ingénieur,5,1,GESI5109,Technologie avancée GESI 9,3,Spécialité,GESI
+Ingénieur,5,1,GESI5110,Systèmes GESI 10,3,Spécialité,GESI
+Ingénieur,5,1,GESI5111,Innovation GESI 11,4,Spécialité,GESI
+Ingénieur,5,1,GESI5112,Projet professionnel GESI 12,2,Spécialité,GESI
+Ingénieur,5,2,GESI5201,Projet professionnel GESI 1,3,Spécialité,GESI
+Ingénieur,5,2,GESI5202,Pratique professionnelle GESI 2,3,Spécialité,GESI
+Ingénieur,5,2,GESI5203,Fondamentaux GESI 3,4,Spécialité,GESI
+Ingénieur,5,2,GESI5204,Simulation GESI 4,3,Spécialité,GESI
+Ingénieur,5,2,GESI5205,Gestion GESI 5,4,Spécialité,GESI
+Ingénieur,5,2,GESI5206,Gestion GESI 6,3,Spécialité,GESI
+Ingénieur,5,2,GESI5207,Systèmes GESI 7,4,Spécialité,GESI
+Ingénieur,5,2,GESI5208,Optimisation GESI 8,4,Spécialité,GESI
+Ingénieur,5,2,GESI5209,Instrumentation GESI 9,3,Spécialité,GESI
+Ingénieur,5,2,GESI5210,Simulation GESI 10,4,Spécialité,GESI
+Ingénieur,3,1,QHSEI3101,Instrumentation QHSEI 1,3,Spécialité,QHSEI
+Ingénieur,3,1,QHSEI3102,Systèmes QHSEI 2,3,Spécialité,QHSEI
+Ingénieur,3,1,QHSEI3103,Fondamentaux QHSEI 3,4,Spécialité,QHSEI
+Ingénieur,3,1,QHSEI3104,Simulation QHSEI 4,2,Spécialité,QHSEI
+Ingénieur,3,1,QHSEI3105,Contrôle qualité QHSEI 5,4,Spécialité,QHSEI
+Ingénieur,3,1,QHSEI3106,Gestion QHSEI 6,3,Spécialité,QHSEI
+Ingénieur,3,1,QHSEI3107,Innovation QHSEI 7,3,Spécialité,QHSEI
+Ingénieur,3,1,QHSEI3108,Contrôle qualité QHSEI 8,4,Spécialité,QHSEI
+Ingénieur,3,1,QHSEI3109,Instrumentation QHSEI 9,3,Spécialité,QHSEI
+Ingénieur,3,1,QHSEI3110,Simulation QHSEI 10,4,Spécialité,QHSEI
+Ingénieur,3,1,QHSEI3111,Contrôle qualité QHSEI 11,4,Spécialité,QHSEI
+Ingénieur,3,1,QHSEI3112,Normes et standards QHSEI 12,3,Spécialité,QHSEI
+Ingénieur,3,2,QHSEI3201,Technologie avancée QHSEI 1,3,Spécialité,QHSEI
+Ingénieur,3,2,QHSEI3202,Gestion QHSEI 2,4,Spécialité,QHSEI
+Ingénieur,3,2,QHSEI3203,Pratique professionnelle QHSEI 3,4,Spécialité,QHSEI
+Ingénieur,3,2,QHSEI3204,Technologie avancée QHSEI 4,2,Spécialité,QHSEI
+Ingénieur,3,2,QHSEI3205,Gestion QHSEI 5,4,Spécialité,QHSEI
+Ingénieur,3,2,QHSEI3206,Optimisation QHSEI 6,3,Spécialité,QHSEI
+Ingénieur,3,2,QHSEI3207,Maintenance QHSEI 7,3,Spécialité,QHSEI
+Ingénieur,3,2,QHSEI3208,Fondamentaux QHSEI 8,4,Spécialité,QHSEI
+Ingénieur,3,2,QHSEI3209,Gestion QHSEI 9,2,Spécialité,QHSEI
+Ingénieur,3,2,QHSEI3210,Contrôle qualité QHSEI 10,3,Spécialité,QHSEI
+Ingénieur,4,1,QHSEI4101,Systèmes QHSEI 1,4,Spécialité,QHSEI
+Ingénieur,4,1,QHSEI4102,Pratique professionnelle QHSEI 2,3,Spécialité,QHSEI
+Ingénieur,4,1,QHSEI4103,Maintenance QHSEI 3,4,Spécialité,QHSEI
+Ingénieur,4,1,QHSEI4104,Projet professionnel QHSEI 4,2,Spécialité,QHSEI
+Ingénieur,4,1,QHSEI4105,Fondamentaux QHSEI 5,4,Spécialité,QHSEI
+Ingénieur,4,1,QHSEI4106,Simulation QHSEI 6,2,Spécialité,QHSEI
+Ingénieur,4,1,QHSEI4107,Simulation QHSEI 7,4,Spécialité,QHSEI
+Ingénieur,4,1,QHSEI4108,Normes et standards QHSEI 8,4,Spécialité,QHSEI
+Ingénieur,4,1,QHSEI4109,Systèmes QHSEI 9,4,Spécialité,QHSEI
+Ingénieur,4,1,QHSEI4110,Contrôle qualité QHSEI 10,3,Spécialité,QHSEI
+Ingénieur,4,1,QHSEI4111,Maintenance QHSEI 11,4,Spécialité,QHSEI
+Ingénieur,4,2,QHSEI4201,Maintenance QHSEI 1,3,Spécialité,QHSEI
+Ingénieur,4,2,QHSEI4202,Gestion QHSEI 2,4,Spécialité,QHSEI
+Ingénieur,4,2,QHSEI4203,Instrumentation QHSEI 3,4,Spécialité,QHSEI
+Ingénieur,4,2,QHSEI4204,Instrumentation QHSEI 4,4,Spécialité,QHSEI
+Ingénieur,4,2,QHSEI4205,Simulation QHSEI 5,3,Spécialité,QHSEI
+Ingénieur,4,2,QHSEI4206,Projet professionnel QHSEI 6,4,Spécialité,QHSEI
+Ingénieur,4,2,QHSEI4207,Projet professionnel QHSEI 7,4,Spécialité,QHSEI
+Ingénieur,4,2,QHSEI4208,Systèmes QHSEI 8,3,Spécialité,QHSEI
+Ingénieur,4,2,QHSEI4209,Projet professionnel QHSEI 9,4,Spécialité,QHSEI
+Ingénieur,4,2,QHSEI4210,Technologie avancée QHSEI 10,2,Spécialité,QHSEI
+Ingénieur,4,2,QHSEI4211,Systèmes QHSEI 11,4,Spécialité,QHSEI
+Ingénieur,5,1,QHSEI5101,Systèmes QHSEI 1,3,Spécialité,QHSEI
+Ingénieur,5,1,QHSEI5102,Normes et standards QHSEI 2,3,Spécialité,QHSEI
+Ingénieur,5,1,QHSEI5103,Maintenance QHSEI 3,3,Spécialité,QHSEI
+Ingénieur,5,1,QHSEI5104,Normes et standards QHSEI 4,4,Spécialité,QHSEI
+Ingénieur,5,1,QHSEI5105,Simulation QHSEI 5,3,Spécialité,QHSEI
+Ingénieur,5,1,QHSEI5106,Maintenance QHSEI 6,3,Spécialité,QHSEI
+Ingénieur,5,1,QHSEI5107,Technologie avancée QHSEI 7,4,Spécialité,QHSEI
+Ingénieur,5,1,QHSEI5108,Gestion QHSEI 8,3,Spécialité,QHSEI
+Ingénieur,5,1,QHSEI5109,Pratique professionnelle QHSEI 9,4,Spécialité,QHSEI
+Ingénieur,5,1,QHSEI5110,Fondamentaux QHSEI 10,4,Spécialité,QHSEI
+Ingénieur,5,2,QHSEI5201,Instrumentation QHSEI 1,4,Spécialité,QHSEI
+Ingénieur,5,2,QHSEI5202,Normes et standards QHSEI 2,4,Spécialité,QHSEI
+Ingénieur,5,2,QHSEI5203,Maintenance QHSEI 3,2,Spécialité,QHSEI
+Ingénieur,5,2,QHSEI5204,Instrumentation QHSEI 4,3,Spécialité,QHSEI
+Ingénieur,5,2,QHSEI5205,Contrôle qualité QHSEI 5,2,Spécialité,QHSEI
+Ingénieur,5,2,QHSEI5206,Instrumentation QHSEI 6,2,Spécialité,QHSEI
+Ingénieur,5,2,QHSEI5207,Projet professionnel QHSEI 7,2,Spécialité,QHSEI
+Ingénieur,5,2,QHSEI5208,Maintenance QHSEI 8,2,Spécialité,QHSEI
+Ingénieur,5,2,QHSEI5209,Instrumentation QHSEI 9,4,Spécialité,QHSEI
+Ingénieur,5,2,QHSEI5210,Fondamentaux QHSEI 10,3,Spécialité,QHSEI
+Ingénieur,3,1,GAM3101,Normes et standards GAM 1,3,Spécialité,GAM
+Ingénieur,3,1,GAM3102,Gestion GAM 2,2,Spécialité,GAM
+Ingénieur,3,1,GAM3103,Technologie avancée GAM 3,4,Spécialité,GAM
+Ingénieur,3,1,GAM3104,Maintenance GAM 4,3,Spécialité,GAM
+Ingénieur,3,1,GAM3105,Maintenance GAM 5,4,Spécialité,GAM
+Ingénieur,3,1,GAM3106,Pratique professionnelle GAM 6,4,Spécialité,GAM
+Ingénieur,3,1,GAM3107,Projet professionnel GAM 7,4,Spécialité,GAM
+Ingénieur,3,1,GAM3108,Normes et standards GAM 8,4,Spécialité,GAM
+Ingénieur,3,1,GAM3109,Simulation GAM 9,4,Spécialité,GAM
+Ingénieur,3,1,GAM3110,Optimisation GAM 10,4,Spécialité,GAM
+Ingénieur,3,1,GAM3111,Simulation GAM 11,4,Spécialité,GAM
+Ingénieur,3,2,GAM3201,Fondamentaux GAM 1,4,Spécialité,GAM
+Ingénieur,3,2,GAM3202,Systèmes GAM 2,3,Spécialité,GAM
+Ingénieur,3,2,GAM3203,Simulation GAM 3,4,Spécialité,GAM
+Ingénieur,3,2,GAM3204,Fondamentaux GAM 4,3,Spécialité,GAM
+Ingénieur,3,2,GAM3205,Optimisation GAM 5,4,Spécialité,GAM
+Ingénieur,3,2,GAM3206,Contrôle qualité GAM 6,2,Spécialité,GAM
+Ingénieur,3,2,GAM3207,Technologie avancée GAM 7,3,Spécialité,GAM
+Ingénieur,3,2,GAM3208,Technologie avancée GAM 8,2,Spécialité,GAM
+Ingénieur,3,2,GAM3209,Fondamentaux GAM 9,4,Spécialité,GAM
+Ingénieur,3,2,GAM3210,Contrôle qualité GAM 10,4,Spécialité,GAM
+Ingénieur,3,2,GAM3211,Maintenance GAM 11,4,Spécialité,GAM
+Ingénieur,4,1,GAM4101,Innovation GAM 1,4,Spécialité,GAM
+Ingénieur,4,1,GAM4102,Maintenance GAM 2,3,Spécialité,GAM
+Ingénieur,4,1,GAM4103,Contrôle qualité GAM 3,4,Spécialité,GAM
+Ingénieur,4,1,GAM4104,Pratique professionnelle GAM 4,4,Spécialité,GAM
+Ingénieur,4,1,GAM4105,Instrumentation GAM 5,4,Spécialité,GAM
+Ingénieur,4,1,GAM4106,Projet professionnel GAM 6,4,Spécialité,GAM
+Ingénieur,4,1,GAM4107,Innovation GAM 7,2,Spécialité,GAM
+Ingénieur,4,1,GAM4108,Systèmes GAM 8,4,Spécialité,GAM
+Ingénieur,4,1,GAM4109,Projet professionnel GAM 9,4,Spécialité,GAM
+Ingénieur,4,1,GAM4110,Normes et standards GAM 10,3,Spécialité,GAM
+Ingénieur,4,1,GAM4111,Normes et standards GAM 11,4,Spécialité,GAM
+Ingénieur,4,2,GAM4201,Simulation GAM 1,4,Spécialité,GAM
+Ingénieur,4,2,GAM4202,Contrôle qualité GAM 2,3,Spécialité,GAM
+Ingénieur,4,2,GAM4203,Systèmes GAM 3,4,Spécialité,GAM
+Ingénieur,4,2,GAM4204,Fondamentaux GAM 4,2,Spécialité,GAM
+Ingénieur,4,2,GAM4205,Projet professionnel GAM 5,4,Spécialité,GAM
+Ingénieur,4,2,GAM4206,Gestion GAM 6,4,Spécialité,GAM
+Ingénieur,4,2,GAM4207,Systèmes GAM 7,3,Spécialité,GAM
+Ingénieur,4,2,GAM4208,Simulation GAM 8,3,Spécialité,GAM
+Ingénieur,4,2,GAM4209,Systèmes GAM 9,4,Spécialité,GAM
+Ingénieur,4,2,GAM4210,Normes et standards GAM 10,2,Spécialité,GAM
+Ingénieur,4,2,GAM4211,Projet professionnel GAM 11,4,Spécialité,GAM
+Ingénieur,5,1,GAM5101,Instrumentation GAM 1,3,Spécialité,GAM
+Ingénieur,5,1,GAM5102,Simulation GAM 2,2,Spécialité,GAM
+Ingénieur,5,1,GAM5103,Optimisation GAM 3,3,Spécialité,GAM
+Ingénieur,5,1,GAM5104,Instrumentation GAM 4,3,Spécialité,GAM
+Ingénieur,5,1,GAM5105,Innovation GAM 5,4,Spécialité,GAM
+Ingénieur,5,1,GAM5106,Instrumentation GAM 6,2,Spécialité,GAM
+Ingénieur,5,1,GAM5107,Normes et standards GAM 7,3,Spécialité,GAM
+Ingénieur,5,1,GAM5108,Maintenance GAM 8,4,Spécialité,GAM
+Ingénieur,5,1,GAM5109,Normes et standards GAM 9,3,Spécialité,GAM
+Ingénieur,5,1,GAM5110,Optimisation GAM 10,4,Spécialité,GAM
+Ingénieur,5,1,GAM5111,Simulation GAM 11,2,Spécialité,GAM
+Ingénieur,5,1,GAM5112,Maintenance GAM 12,4,Spécialité,GAM
+Ingénieur,5,2,GAM5201,Normes et standards GAM 1,2,Spécialité,GAM
+Ingénieur,5,2,GAM5202,Pratique professionnelle GAM 2,3,Spécialité,GAM
+Ingénieur,5,2,GAM5203,Technologie avancée GAM 3,2,Spécialité,GAM
+Ingénieur,5,2,GAM5204,Technologie avancée GAM 4,4,Spécialité,GAM
+Ingénieur,5,2,GAM5205,Instrumentation GAM 5,2,Spécialité,GAM
+Ingénieur,5,2,GAM5206,Pratique professionnelle GAM 6,3,Spécialité,GAM
+Ingénieur,5,2,GAM5207,Fondamentaux GAM 7,3,Spécialité,GAM
+Ingénieur,5,2,GAM5208,Fondamentaux GAM 8,4,Spécialité,GAM
+Ingénieur,5,2,GAM5209,Innovation GAM 9,4,Spécialité,GAM
+Ingénieur,5,2,GAM5210,Projet professionnel GAM 10,4,Spécialité,GAM
+Ingénieur,3,1,GMP3101,Systèmes GMP 1,4,Spécialité,GMP
+Ingénieur,3,1,GMP3102,Gestion GMP 2,4,Spécialité,GMP
+Ingénieur,3,1,GMP3103,Maintenance GMP 3,4,Spécialité,GMP
+Ingénieur,3,1,GMP3104,Normes et standards GMP 4,4,Spécialité,GMP
+Ingénieur,3,1,GMP3105,Contrôle qualité GMP 5,3,Spécialité,GMP
+Ingénieur,3,1,GMP3106,Simulation GMP 6,2,Spécialité,GMP
+Ingénieur,3,1,GMP3107,Projet professionnel GMP 7,4,Spécialité,GMP
+Ingénieur,3,1,GMP3108,Contrôle qualité GMP 8,2,Spécialité,GMP
+Ingénieur,3,1,GMP3109,Normes et standards GMP 9,4,Spécialité,GMP
+Ingénieur,3,1,GMP3110,Contrôle qualité GMP 10,4,Spécialité,GMP
+Ingénieur,3,1,GMP3111,Innovation GMP 11,3,Spécialité,GMP
+Ingénieur,3,2,GMP3201,Innovation GMP 1,3,Spécialité,GMP
+Ingénieur,3,2,GMP3202,Gestion GMP 2,4,Spécialité,GMP
+Ingénieur,3,2,GMP3203,Maintenance GMP 3,3,Spécialité,GMP
+Ingénieur,3,2,GMP3204,Contrôle qualité GMP 4,2,Spécialité,GMP
+Ingénieur,3,2,GMP3205,Instrumentation GMP 5,2,Spécialité,GMP
+Ingénieur,3,2,GMP3206,Instrumentation GMP 6,2,Spécialité,GMP
+Ingénieur,3,2,GMP3207,Instrumentation GMP 7,4,Spécialité,GMP
+Ingénieur,3,2,GMP3208,Systèmes GMP 8,3,Spécialité,GMP
+Ingénieur,3,2,GMP3209,Technologie avancée GMP 9,4,Spécialité,GMP
+Ingénieur,3,2,GMP3210,Fondamentaux GMP 10,2,Spécialité,GMP
+Ingénieur,3,2,GMP3211,Fondamentaux GMP 11,4,Spécialité,GMP
+Ingénieur,3,2,GMP3212,Gestion GMP 12,4,Spécialité,GMP
+Ingénieur,4,1,GMP4101,Innovation GMP 1,4,Spécialité,GMP
+Ingénieur,4,1,GMP4102,Maintenance GMP 2,4,Spécialité,GMP
+Ingénieur,4,1,GMP4103,Pratique professionnelle GMP 3,4,Spécialité,GMP
+Ingénieur,4,1,GMP4104,Pratique professionnelle GMP 4,3,Spécialité,GMP
+Ingénieur,4,1,GMP4105,Pratique professionnelle GMP 5,4,Spécialité,GMP
+Ingénieur,4,1,GMP4106,Projet professionnel GMP 6,2,Spécialité,GMP
+Ingénieur,4,1,GMP4107,Maintenance GMP 7,3,Spécialité,GMP
+Ingénieur,4,1,GMP4108,Simulation GMP 8,3,Spécialité,GMP
+Ingénieur,4,1,GMP4109,Innovation GMP 9,2,Spécialité,GMP
+Ingénieur,4,1,GMP4110,Optimisation GMP 10,3,Spécialité,GMP
+Ingénieur,4,1,GMP4111,Fondamentaux GMP 11,4,Spécialité,GMP
+Ingénieur,4,1,GMP4112,Instrumentation GMP 12,3,Spécialité,GMP
+Ingénieur,4,2,GMP4201,Contrôle qualité GMP 1,4,Spécialité,GMP
+Ingénieur,4,2,GMP4202,Systèmes GMP 2,2,Spécialité,GMP
+Ingénieur,4,2,GMP4203,Technologie avancée GMP 3,4,Spécialité,GMP
+Ingénieur,4,2,GMP4204,Instrumentation GMP 4,3,Spécialité,GMP
+Ingénieur,4,2,GMP4205,Technologie avancée GMP 5,4,Spécialité,GMP
+Ingénieur,4,2,GMP4206,Technologie avancée GMP 6,2,Spécialité,GMP
+Ingénieur,4,2,GMP4207,Instrumentation GMP 7,4,Spécialité,GMP
+Ingénieur,4,2,GMP4208,Fondamentaux GMP 8,2,Spécialité,GMP
+Ingénieur,4,2,GMP4209,Technologie avancée GMP 9,4,Spécialité,GMP
+Ingénieur,4,2,GMP4210,Fondamentaux GMP 10,4,Spécialité,GMP
+Ingénieur,5,1,GMP5101,Innovation GMP 1,4,Spécialité,GMP
+Ingénieur,5,1,GMP5102,Optimisation GMP 2,4,Spécialité,GMP
+Ingénieur,5,1,GMP5103,Fondamentaux GMP 3,4,Spécialité,GMP
+Ingénieur,5,1,GMP5104,Systèmes GMP 4,3,Spécialité,GMP
+Ingénieur,5,1,GMP5105,Instrumentation GMP 5,2,Spécialité,GMP
+Ingénieur,5,1,GMP5106,Gestion GMP 6,2,Spécialité,GMP
+Ingénieur,5,1,GMP5107,Instrumentation GMP 7,4,Spécialité,GMP
+Ingénieur,5,1,GMP5108,Gestion GMP 8,4,Spécialité,GMP
+Ingénieur,5,1,GMP5109,Normes et standards GMP 9,4,Spécialité,GMP
+Ingénieur,5,1,GMP5110,Instrumentation GMP 10,4,Spécialité,GMP
+Ingénieur,5,1,GMP5111,Systèmes GMP 11,4,Spécialité,GMP
+Ingénieur,5,1,GMP5112,Innovation GMP 12,3,Spécialité,GMP
+Ingénieur,5,2,GMP5201,Contrôle qualité GMP 1,3,Spécialité,GMP
+Ingénieur,5,2,GMP5202,Fondamentaux GMP 2,4,Spécialité,GMP
+Ingénieur,5,2,GMP5203,Technologie avancée GMP 3,4,Spécialité,GMP
+Ingénieur,5,2,GMP5204,Pratique professionnelle GMP 4,3,Spécialité,GMP
+Ingénieur,5,2,GMP5205,Maintenance GMP 5,2,Spécialité,GMP
+Ingénieur,5,2,GMP5206,Gestion GMP 6,4,Spécialité,GMP
+Ingénieur,5,2,GMP5207,Technologie avancée GMP 7,4,Spécialité,GMP
+Ingénieur,5,2,GMP5208,Gestion GMP 8,4,Spécialité,GMP
+Ingénieur,5,2,GMP5209,Optimisation GMP 9,4,Spécialité,GMP
+Ingénieur,5,2,GMP5210,Normes et standards GMP 10,3,Spécialité,GMP
+Ingénieur,5,2,GMP5211,Instrumentation GMP 11,4,Spécialité,GMP
+Ingénieur,3,1,GPR3101,Systèmes GPR 1,4,Spécialité,GPR
+Ingénieur,3,1,GPR3102,Simulation GPR 2,4,Spécialité,GPR
+Ingénieur,3,1,GPR3103,Technologie avancée GPR 3,4,Spécialité,GPR
+Ingénieur,3,1,GPR3104,Optimisation GPR 4,4,Spécialité,GPR
+Ingénieur,3,1,GPR3105,Technologie avancée GPR 5,2,Spécialité,GPR
+Ingénieur,3,1,GPR3106,Gestion GPR 6,3,Spécialité,GPR
+Ingénieur,3,1,GPR3107,Simulation GPR 7,3,Spécialité,GPR
+Ingénieur,3,1,GPR3108,Maintenance GPR 8,3,Spécialité,GPR
+Ingénieur,3,1,GPR3109,Instrumentation GPR 9,4,Spécialité,GPR
+Ingénieur,3,1,GPR3110,Maintenance GPR 10,4,Spécialité,GPR
+Ingénieur,3,1,GPR3111,Maintenance GPR 11,4,Spécialité,GPR
+Ingénieur,3,2,GPR3201,Pratique professionnelle GPR 1,3,Spécialité,GPR
+Ingénieur,3,2,GPR3202,Gestion GPR 2,2,Spécialité,GPR
+Ingénieur,3,2,GPR3203,Contrôle qualité GPR 3,3,Spécialité,GPR
+Ingénieur,3,2,GPR3204,Optimisation GPR 4,3,Spécialité,GPR
+Ingénieur,3,2,GPR3205,Systèmes GPR 5,3,Spécialité,GPR
+Ingénieur,3,2,GPR3206,Normes et standards GPR 6,4,Spécialité,GPR
+Ingénieur,3,2,GPR3207,Optimisation GPR 7,2,Spécialité,GPR
+Ingénieur,3,2,GPR3208,Pratique professionnelle GPR 8,2,Spécialité,GPR
+Ingénieur,3,2,GPR3209,Projet professionnel GPR 9,2,Spécialité,GPR
+Ingénieur,3,2,GPR3210,Systèmes GPR 10,3,Spécialité,GPR
+Ingénieur,4,1,GPR4101,Technologie avancée GPR 1,4,Spécialité,GPR
+Ingénieur,4,1,GPR4102,Systèmes GPR 2,4,Spécialité,GPR
+Ingénieur,4,1,GPR4103,Instrumentation GPR 3,2,Spécialité,GPR
+Ingénieur,4,1,GPR4104,Maintenance GPR 4,3,Spécialité,GPR
+Ingénieur,4,1,GPR4105,Instrumentation GPR 5,2,Spécialité,GPR
+Ingénieur,4,1,GPR4106,Instrumentation GPR 6,4,Spécialité,GPR
+Ingénieur,4,1,GPR4107,Maintenance GPR 7,3,Spécialité,GPR
+Ingénieur,4,1,GPR4108,Fondamentaux GPR 8,4,Spécialité,GPR
+Ingénieur,4,1,GPR4109,Contrôle qualité GPR 9,4,Spécialité,GPR
+Ingénieur,4,1,GPR4110,Maintenance GPR 10,3,Spécialité,GPR
+Ingénieur,4,1,GPR4111,Innovation GPR 11,4,Spécialité,GPR
+Ingénieur,4,1,GPR4112,Pratique professionnelle GPR 12,4,Spécialité,GPR
+Ingénieur,4,2,GPR4201,Contrôle qualité GPR 1,2,Spécialité,GPR
+Ingénieur,4,2,GPR4202,Projet professionnel GPR 2,2,Spécialité,GPR
+Ingénieur,4,2,GPR4203,Fondamentaux GPR 3,4,Spécialité,GPR
+Ingénieur,4,2,GPR4204,Projet professionnel GPR 4,4,Spécialité,GPR
+Ingénieur,4,2,GPR4205,Pratique professionnelle GPR 5,3,Spécialité,GPR
+Ingénieur,4,2,GPR4206,Maintenance GPR 6,3,Spécialité,GPR
+Ingénieur,4,2,GPR4207,Pratique professionnelle GPR 7,4,Spécialité,GPR
+Ingénieur,4,2,GPR4208,Maintenance GPR 8,4,Spécialité,GPR
+Ingénieur,4,2,GPR4209,Pratique professionnelle GPR 9,2,Spécialité,GPR
+Ingénieur,4,2,GPR4210,Systèmes GPR 10,2,Spécialité,GPR
+Ingénieur,4,2,GPR4211,Optimisation GPR 11,4,Spécialité,GPR
+Ingénieur,5,1,GPR5101,Technologie avancée GPR 1,2,Spécialité,GPR
+Ingénieur,5,1,GPR5102,Systèmes GPR 2,3,Spécialité,GPR
+Ingénieur,5,1,GPR5103,Innovation GPR 3,3,Spécialité,GPR
+Ingénieur,5,1,GPR5104,Simulation GPR 4,4,Spécialité,GPR
+Ingénieur,5,1,GPR5105,Innovation GPR 5,2,Spécialité,GPR
+Ingénieur,5,1,GPR5106,Gestion GPR 6,4,Spécialité,GPR
+Ingénieur,5,1,GPR5107,Simulation GPR 7,3,Spécialité,GPR
+Ingénieur,5,1,GPR5108,Contrôle qualité GPR 8,3,Spécialité,GPR
+Ingénieur,5,1,GPR5109,Projet professionnel GPR 9,4,Spécialité,GPR
+Ingénieur,5,1,GPR5110,Innovation GPR 10,3,Spécialité,GPR
+Ingénieur,5,1,GPR5111,Projet professionnel GPR 11,3,Spécialité,GPR
+Ingénieur,5,1,GPR5112,Technologie avancée GPR 12,4,Spécialité,GPR
+Ingénieur,5,2,GPR5201,Fondamentaux GPR 1,4,Spécialité,GPR
+Ingénieur,5,2,GPR5202,Maintenance GPR 2,4,Spécialité,GPR
+Ingénieur,5,2,GPR5203,Gestion GPR 3,3,Spécialité,GPR
+Ingénieur,5,2,GPR5204,Technologie avancée GPR 4,4,Spécialité,GPR
+Ingénieur,5,2,GPR5205,Optimisation GPR 5,3,Spécialité,GPR
+Ingénieur,5,2,GPR5206,Instrumentation GPR 6,4,Spécialité,GPR
+Ingénieur,5,2,GPR5207,Instrumentation GPR 7,4,Spécialité,GPR
+Ingénieur,5,2,GPR5208,Gestion GPR 8,2,Spécialité,GPR
+Ingénieur,5,2,GPR5209,Projet professionnel GPR 9,3,Spécialité,GPR
+Ingénieur,5,2,GPR5210,Pratique professionnelle GPR 10,4,Spécialité,GPR
+Ingénieur,5,2,GPR5211,Normes et standards GPR 11,4,Spécialité,GPR
+Ingénieur,5,2,GPR5212,Pratique professionnelle GPR 12,2,Spécialité,GPR
+Ingénieur,3,1,GE3101,Gestion GE 1,4,Spécialité,GE
+Ingénieur,3,1,GE3102,Simulation GE 2,3,Spécialité,GE
+Ingénieur,3,1,GE3103,Gestion GE 3,4,Spécialité,GE
+Ingénieur,3,1,GE3104,Pratique professionnelle GE 4,4,Spécialité,GE
+Ingénieur,3,1,GE3105,Innovation GE 5,4,Spécialité,GE
+Ingénieur,3,1,GE3106,Optimisation GE 6,4,Spécialité,GE
+Ingénieur,3,1,GE3107,Systèmes GE 7,4,Spécialité,GE
+Ingénieur,3,1,GE3108,Instrumentation GE 8,4,Spécialité,GE
+Ingénieur,3,1,GE3109,Gestion GE 9,2,Spécialité,GE
+Ingénieur,3,1,GE3110,Projet professionnel GE 10,4,Spécialité,GE
+Ingénieur,3,2,GE3201,Simulation GE 1,4,Spécialité,GE
+Ingénieur,3,2,GE3202,Maintenance GE 2,2,Spécialité,GE
+Ingénieur,3,2,GE3203,Gestion GE 3,4,Spécialité,GE
+Ingénieur,3,2,GE3204,Optimisation GE 4,4,Spécialité,GE
+Ingénieur,3,2,GE3205,Contrôle qualité GE 5,4,Spécialité,GE
+Ingénieur,3,2,GE3206,Fondamentaux GE 6,4,Spécialité,GE
+Ingénieur,3,2,GE3207,Pratique professionnelle GE 7,3,Spécialité,GE
+Ingénieur,3,2,GE3208,Normes et standards GE 8,2,Spécialité,GE
+Ingénieur,3,2,GE3209,Technologie avancée GE 9,4,Spécialité,GE
+Ingénieur,3,2,GE3210,Technologie avancée GE 10,3,Spécialité,GE
+Ingénieur,4,1,GE4101,Innovation GE 1,2,Spécialité,GE
+Ingénieur,4,1,GE4102,Optimisation GE 2,4,Spécialité,GE
+Ingénieur,4,1,GE4103,Gestion GE 3,3,Spécialité,GE
+Ingénieur,4,1,GE4104,Fondamentaux GE 4,3,Spécialité,GE
+Ingénieur,4,1,GE4105,Simulation GE 5,4,Spécialité,GE
+Ingénieur,4,1,GE4106,Instrumentation GE 6,4,Spécialité,GE
+Ingénieur,4,1,GE4107,Innovation GE 7,4,Spécialité,GE
+Ingénieur,4,1,GE4108,Systèmes GE 8,3,Spécialité,GE
+Ingénieur,4,1,GE4109,Pratique professionnelle GE 9,2,Spécialité,GE
+Ingénieur,4,1,GE4110,Simulation GE 10,4,Spécialité,GE
+Ingénieur,4,2,GE4201,Innovation GE 1,2,Spécialité,GE
+Ingénieur,4,2,GE4202,Simulation GE 2,4,Spécialité,GE
+Ingénieur,4,2,GE4203,Instrumentation GE 3,2,Spécialité,GE
+Ingénieur,4,2,GE4204,Systèmes GE 4,2,Spécialité,GE
+Ingénieur,4,2,GE4205,Maintenance GE 5,4,Spécialité,GE
+Ingénieur,4,2,GE4206,Innovation GE 6,4,Spécialité,GE
+Ingénieur,4,2,GE4207,Innovation GE 7,4,Spécialité,GE
+Ingénieur,4,2,GE4208,Pratique professionnelle GE 8,4,Spécialité,GE
+Ingénieur,4,2,GE4209,Systèmes GE 9,3,Spécialité,GE
+Ingénieur,4,2,GE4210,Fondamentaux GE 10,4,Spécialité,GE
+Ingénieur,5,1,GE5101,Fondamentaux GE 1,3,Spécialité,GE
+Ingénieur,5,1,GE5102,Fondamentaux GE 2,3,Spécialité,GE
+Ingénieur,5,1,GE5103,Technologie avancée GE 3,3,Spécialité,GE
+Ingénieur,5,1,GE5104,Pratique professionnelle GE 4,4,Spécialité,GE
+Ingénieur,5,1,GE5105,Normes et standards GE 5,3,Spécialité,GE
+Ingénieur,5,1,GE5106,Gestion GE 6,2,Spécialité,GE
+Ingénieur,5,1,GE5107,Systèmes GE 7,3,Spécialité,GE
+Ingénieur,5,1,GE5108,Projet professionnel GE 8,3,Spécialité,GE
+Ingénieur,5,1,GE5109,Contrôle qualité GE 9,4,Spécialité,GE
+Ingénieur,5,1,GE5110,Normes et standards GE 10,3,Spécialité,GE
+Ingénieur,5,1,GE5111,Contrôle qualité GE 11,4,Spécialité,GE
+Ingénieur,5,1,GE5112,Fondamentaux GE 12,2,Spécialité,GE
+Ingénieur,5,2,GE5201,Normes et standards GE 1,3,Spécialité,GE
+Ingénieur,5,2,GE5202,Projet professionnel GE 2,2,Spécialité,GE
+Ingénieur,5,2,GE5203,Maintenance GE 3,4,Spécialité,GE
+Ingénieur,5,2,GE5204,Maintenance GE 4,3,Spécialité,GE
+Ingénieur,5,2,GE5205,Gestion GE 5,3,Spécialité,GE
+Ingénieur,5,2,GE5206,Projet professionnel GE 6,4,Spécialité,GE
+Ingénieur,5,2,GE5207,Projet professionnel GE 7,3,Spécialité,GE
+Ingénieur,5,2,GE5208,Contrôle qualité GE 8,3,Spécialité,GE
+Ingénieur,5,2,GE5209,Contrôle qualité GE 9,4,Spécialité,GE
+Ingénieur,5,2,GE5210,Simulation GE 10,3,Spécialité,GE
+Ingénieur,3,1,GM3101,Systèmes GM 1,4,Spécialité,GM
+Ingénieur,3,1,GM3102,Projet professionnel GM 2,4,Spécialité,GM
+Ingénieur,3,1,GM3103,Optimisation GM 3,4,Spécialité,GM
+Ingénieur,3,1,GM3104,Optimisation GM 4,3,Spécialité,GM
+Ingénieur,3,1,GM3105,Pratique professionnelle GM 5,4,Spécialité,GM
+Ingénieur,3,1,GM3106,Pratique professionnelle GM 6,4,Spécialité,GM
+Ingénieur,3,1,GM3107,Maintenance GM 7,3,Spécialité,GM
+Ingénieur,3,1,GM3108,Simulation GM 8,4,Spécialité,GM
+Ingénieur,3,1,GM3109,Pratique professionnelle GM 9,4,Spécialité,GM
+Ingénieur,3,1,GM3110,Innovation GM 10,4,Spécialité,GM
+Ingénieur,3,2,GM3201,Simulation GM 1,2,Spécialité,GM
+Ingénieur,3,2,GM3202,Simulation GM 2,4,Spécialité,GM
+Ingénieur,3,2,GM3203,Projet professionnel GM 3,4,Spécialité,GM
+Ingénieur,3,2,GM3204,Instrumentation GM 4,4,Spécialité,GM
+Ingénieur,3,2,GM3205,Maintenance GM 5,4,Spécialité,GM
+Ingénieur,3,2,GM3206,Maintenance GM 6,4,Spécialité,GM
+Ingénieur,3,2,GM3207,Systèmes GM 7,2,Spécialité,GM
+Ingénieur,3,2,GM3208,Pratique professionnelle GM 8,4,Spécialité,GM
+Ingénieur,3,2,GM3209,Optimisation GM 9,4,Spécialité,GM
+Ingénieur,3,2,GM3210,Instrumentation GM 10,3,Spécialité,GM
+Ingénieur,4,1,GM4101,Projet professionnel GM 1,2,Spécialité,GM
+Ingénieur,4,1,GM4102,Innovation GM 2,2,Spécialité,GM
+Ingénieur,4,1,GM4103,Gestion GM 3,3,Spécialité,GM
+Ingénieur,4,1,GM4104,Pratique professionnelle GM 4,4,Spécialité,GM
+Ingénieur,4,1,GM4105,Innovation GM 5,4,Spécialité,GM
+Ingénieur,4,1,GM4106,Maintenance GM 6,4,Spécialité,GM
+Ingénieur,4,1,GM4107,Instrumentation GM 7,4,Spécialité,GM
+Ingénieur,4,1,GM4108,Systèmes GM 8,4,Spécialité,GM
+Ingénieur,4,1,GM4109,Innovation GM 9,3,Spécialité,GM
+Ingénieur,4,1,GM4110,Gestion GM 10,4,Spécialité,GM
+Ingénieur,4,2,GM4201,Optimisation GM 1,3,Spécialité,GM
+Ingénieur,4,2,GM4202,Fondamentaux GM 2,4,Spécialité,GM
+Ingénieur,4,2,GM4203,Optimisation GM 3,4,Spécialité,GM
+Ingénieur,4,2,GM4204,Systèmes GM 4,3,Spécialité,GM
+Ingénieur,4,2,GM4205,Innovation GM 5,3,Spécialité,GM
+Ingénieur,4,2,GM4206,Gestion GM 6,3,Spécialité,GM
+Ingénieur,4,2,GM4207,Fondamentaux GM 7,2,Spécialité,GM
+Ingénieur,4,2,GM4208,Optimisation GM 8,3,Spécialité,GM
+Ingénieur,4,2,GM4209,Simulation GM 9,4,Spécialité,GM
+Ingénieur,4,2,GM4210,Fondamentaux GM 10,3,Spécialité,GM
+Ingénieur,4,2,GM4211,Projet professionnel GM 11,2,Spécialité,GM
+Ingénieur,5,1,GM5101,Gestion GM 1,2,Spécialité,GM
+Ingénieur,5,1,GM5102,Contrôle qualité GM 2,4,Spécialité,GM
+Ingénieur,5,1,GM5103,Normes et standards GM 3,2,Spécialité,GM
+Ingénieur,5,1,GM5104,Contrôle qualité GM 4,4,Spécialité,GM
+Ingénieur,5,1,GM5105,Systèmes GM 5,3,Spécialité,GM
+Ingénieur,5,1,GM5106,Systèmes GM 6,3,Spécialité,GM
+Ingénieur,5,1,GM5107,Contrôle qualité GM 7,3,Spécialité,GM
+Ingénieur,5,1,GM5108,Contrôle qualité GM 8,4,Spécialité,GM
+Ingénieur,5,1,GM5109,Pratique professionnelle GM 9,3,Spécialité,GM
+Ingénieur,5,1,GM5110,Fondamentaux GM 10,4,Spécialité,GM
+Ingénieur,5,2,GM5201,Technologie avancée GM 1,4,Spécialité,GM
+Ingénieur,5,2,GM5202,Simulation GM 2,4,Spécialité,GM
+Ingénieur,5,2,GM5203,Gestion GM 3,3,Spécialité,GM
+Ingénieur,5,2,GM5204,Projet professionnel GM 4,4,Spécialité,GM
+Ingénieur,5,2,GM5205,Contrôle qualité GM 5,2,Spécialité,GM
+Ingénieur,5,2,GM5206,Systèmes GM 6,2,Spécialité,GM
+Ingénieur,5,2,GM5207,Maintenance GM 7,3,Spécialité,GM
+Ingénieur,5,2,GM5208,Technologie avancée GM 8,4,Spécialité,GM
+Ingénieur,5,2,GM5209,Normes et standards GM 9,3,Spécialité,GM
+Ingénieur,5,2,GM5210,Technologie avancée GM 10,4,Spécialité,GM
+Ingénieur,5,2,GM5211,Pratique professionnelle GM 11,4,Spécialité,GM
+Ingénieur,3,1,GP3101,Systèmes GP 1,4,Spécialité,GP
+Ingénieur,3,1,GP3102,Optimisation GP 2,3,Spécialité,GP
+Ingénieur,3,1,GP3103,Pratique professionnelle GP 3,4,Spécialité,GP
+Ingénieur,3,1,GP3104,Instrumentation GP 4,2,Spécialité,GP
+Ingénieur,3,1,GP3105,Fondamentaux GP 5,2,Spécialité,GP
+Ingénieur,3,1,GP3106,Pratique professionnelle GP 6,4,Spécialité,GP
+Ingénieur,3,1,GP3107,Pratique professionnelle GP 7,2,Spécialité,GP
+Ingénieur,3,1,GP3108,Pratique professionnelle GP 8,4,Spécialité,GP
+Ingénieur,3,1,GP3109,Projet professionnel GP 9,4,Spécialité,GP
+Ingénieur,3,1,GP3110,Gestion GP 10,4,Spécialité,GP
+Ingénieur,3,2,GP3201,Normes et standards GP 1,3,Spécialité,GP
+Ingénieur,3,2,GP3202,Normes et standards GP 2,4,Spécialité,GP
+Ingénieur,3,2,GP3203,Fondamentaux GP 3,4,Spécialité,GP
+Ingénieur,3,2,GP3204,Systèmes GP 4,3,Spécialité,GP
+Ingénieur,3,2,GP3205,Systèmes GP 5,2,Spécialité,GP
+Ingénieur,3,2,GP3206,Simulation GP 6,4,Spécialité,GP
+Ingénieur,3,2,GP3207,Fondamentaux GP 7,4,Spécialité,GP
+Ingénieur,3,2,GP3208,Projet professionnel GP 8,4,Spécialité,GP
+Ingénieur,3,2,GP3209,Technologie avancée GP 9,3,Spécialité,GP
+Ingénieur,3,2,GP3210,Normes et standards GP 10,3,Spécialité,GP
+Ingénieur,4,1,GP4101,Innovation GP 1,3,Spécialité,GP
+Ingénieur,4,1,GP4102,Simulation GP 2,3,Spécialité,GP
+Ingénieur,4,1,GP4103,Maintenance GP 3,3,Spécialité,GP
+Ingénieur,4,1,GP4104,Pratique professionnelle GP 4,4,Spécialité,GP
+Ingénieur,4,1,GP4105,Pratique professionnelle GP 5,2,Spécialité,GP
+Ingénieur,4,1,GP4106,Normes et standards GP 6,4,Spécialité,GP
+Ingénieur,4,1,GP4107,Fondamentaux GP 7,4,Spécialité,GP
+Ingénieur,4,1,GP4108,Fondamentaux GP 8,3,Spécialité,GP
+Ingénieur,4,1,GP4109,Pratique professionnelle GP 9,3,Spécialité,GP
+Ingénieur,4,1,GP4110,Innovation GP 10,4,Spécialité,GP
+Ingénieur,4,2,GP4201,Gestion GP 1,3,Spécialité,GP
+Ingénieur,4,2,GP4202,Projet professionnel GP 2,4,Spécialité,GP
+Ingénieur,4,2,GP4203,Contrôle qualité GP 3,2,Spécialité,GP
+Ingénieur,4,2,GP4204,Normes et standards GP 4,2,Spécialité,GP
+Ingénieur,4,2,GP4205,Gestion GP 5,4,Spécialité,GP
+Ingénieur,4,2,GP4206,Instrumentation GP 6,4,Spécialité,GP
+Ingénieur,4,2,GP4207,Innovation GP 7,4,Spécialité,GP
+Ingénieur,4,2,GP4208,Fondamentaux GP 8,3,Spécialité,GP
+Ingénieur,4,2,GP4209,Gestion GP 9,3,Spécialité,GP
+Ingénieur,4,2,GP4210,Normes et standards GP 10,4,Spécialité,GP
+Ingénieur,4,2,GP4211,Gestion GP 11,2,Spécialité,GP
+Ingénieur,4,2,GP4212,Innovation GP 12,2,Spécialité,GP
+Ingénieur,5,1,GP5101,Pratique professionnelle GP 1,4,Spécialité,GP
+Ingénieur,5,1,GP5102,Contrôle qualité GP 2,3,Spécialité,GP
+Ingénieur,5,1,GP5103,Normes et standards GP 3,4,Spécialité,GP
+Ingénieur,5,1,GP5104,Fondamentaux GP 4,4,Spécialité,GP
+Ingénieur,5,1,GP5105,Simulation GP 5,3,Spécialité,GP
+Ingénieur,5,1,GP5106,Technologie avancée GP 6,4,Spécialité,GP
+Ingénieur,5,1,GP5107,Optimisation GP 7,2,Spécialité,GP
+Ingénieur,5,1,GP5108,Instrumentation GP 8,2,Spécialité,GP
+Ingénieur,5,1,GP5109,Maintenance GP 9,4,Spécialité,GP
+Ingénieur,5,1,GP5110,Optimisation GP 10,2,Spécialité,GP
+Ingénieur,5,1,GP5111,Projet professionnel GP 11,3,Spécialité,GP
+Ingénieur,5,1,GP5112,Normes et standards GP 12,4,Spécialité,GP
+Ingénieur,5,2,GP5201,Normes et standards GP 1,4,Spécialité,GP
+Ingénieur,5,2,GP5202,Gestion GP 2,4,Spécialité,GP
+Ingénieur,5,2,GP5203,Pratique professionnelle GP 3,2,Spécialité,GP
+Ingénieur,5,2,GP5204,Projet professionnel GP 4,3,Spécialité,GP
+Ingénieur,5,2,GP5205,Systèmes GP 5,4,Spécialité,GP
+Ingénieur,5,2,GP5206,Optimisation GP 6,4,Spécialité,GP
+Ingénieur,5,2,GP5207,Optimisation GP 7,4,Spécialité,GP
+Ingénieur,5,2,GP5208,Technologie avancée GP 8,4,Spécialité,GP
+Ingénieur,5,2,GP5209,Technologie avancée GP 9,4,Spécialité,GP
+Ingénieur,5,2,GP5210,Innovation GP 10,2,Spécialité,GP
+Ingénieur,5,2,GP5211,Fondamentaux GP 11,3,Spécialité,GP
+Ingénieur,5,2,GP5212,Optimisation GP 12,3,Spécialité,GP
+Ingénieur,3,1,GCI3101,Systèmes GCI 1,3,Spécialité,GCI
+Ingénieur,3,1,GCI3102,Instrumentation GCI 2,4,Spécialité,GCI
+Ingénieur,3,1,GCI3103,Systèmes GCI 3,2,Spécialité,GCI
+Ingénieur,3,1,GCI3104,Technologie avancée GCI 4,3,Spécialité,GCI
+Ingénieur,3,1,GCI3105,Instrumentation GCI 5,2,Spécialité,GCI
+Ingénieur,3,1,GCI3106,Optimisation GCI 6,2,Spécialité,GCI
+Ingénieur,3,1,GCI3107,Fondamentaux GCI 7,4,Spécialité,GCI
+Ingénieur,3,1,GCI3108,Normes et standards GCI 8,4,Spécialité,GCI
+Ingénieur,3,1,GCI3109,Simulation GCI 9,4,Spécialité,GCI
+Ingénieur,3,1,GCI3110,Pratique professionnelle GCI 10,4,Spécialité,GCI
+Ingénieur,3,1,GCI3111,Instrumentation GCI 11,4,Spécialité,GCI
+Ingénieur,3,2,GCI3201,Gestion GCI 1,4,Spécialité,GCI
+Ingénieur,3,2,GCI3202,Pratique professionnelle GCI 2,4,Spécialité,GCI
+Ingénieur,3,2,GCI3203,Innovation GCI 3,3,Spécialité,GCI
+Ingénieur,3,2,GCI3204,Optimisation GCI 4,4,Spécialité,GCI
+Ingénieur,3,2,GCI3205,Contrôle qualité GCI 5,4,Spécialité,GCI
+Ingénieur,3,2,GCI3206,Maintenance GCI 6,4,Spécialité,GCI
+Ingénieur,3,2,GCI3207,Fondamentaux GCI 7,4,Spécialité,GCI
+Ingénieur,3,2,GCI3208,Instrumentation GCI 8,2,Spécialité,GCI
+Ingénieur,3,2,GCI3209,Normes et standards GCI 9,3,Spécialité,GCI
+Ingénieur,3,2,GCI3210,Instrumentation GCI 10,2,Spécialité,GCI
+Ingénieur,4,1,GCI4101,Pratique professionnelle GCI 1,3,Spécialité,GCI
+Ingénieur,4,1,GCI4102,Normes et standards GCI 2,4,Spécialité,GCI
+Ingénieur,4,1,GCI4103,Projet professionnel GCI 3,4,Spécialité,GCI
+Ingénieur,4,1,GCI4104,Technologie avancée GCI 4,4,Spécialité,GCI
+Ingénieur,4,1,GCI4105,Normes et standards GCI 5,4,Spécialité,GCI
+Ingénieur,4,1,GCI4106,Pratique professionnelle GCI 6,2,Spécialité,GCI
+Ingénieur,4,1,GCI4107,Simulation GCI 7,3,Spécialité,GCI
+Ingénieur,4,1,GCI4108,Systèmes GCI 8,3,Spécialité,GCI
+Ingénieur,4,1,GCI4109,Pratique professionnelle GCI 9,4,Spécialité,GCI
+Ingénieur,4,1,GCI4110,Normes et standards GCI 10,3,Spécialité,GCI
+Ingénieur,4,1,GCI4111,Pratique professionnelle GCI 11,2,Spécialité,GCI
+Ingénieur,4,1,GCI4112,Contrôle qualité GCI 12,4,Spécialité,GCI
+Ingénieur,4,2,GCI4201,Technologie avancée GCI 1,3,Spécialité,GCI
+Ingénieur,4,2,GCI4202,Contrôle qualité GCI 2,4,Spécialité,GCI
+Ingénieur,4,2,GCI4203,Technologie avancée GCI 3,4,Spécialité,GCI
+Ingénieur,4,2,GCI4204,Maintenance GCI 4,2,Spécialité,GCI
+Ingénieur,4,2,GCI4205,Optimisation GCI 5,4,Spécialité,GCI
+Ingénieur,4,2,GCI4206,Contrôle qualité GCI 6,4,Spécialité,GCI
+Ingénieur,4,2,GCI4207,Systèmes GCI 7,3,Spécialité,GCI
+Ingénieur,4,2,GCI4208,Projet professionnel GCI 8,2,Spécialité,GCI
+Ingénieur,4,2,GCI4209,Fondamentaux GCI 9,2,Spécialité,GCI
+Ingénieur,4,2,GCI4210,Instrumentation GCI 10,3,Spécialité,GCI
+Ingénieur,4,2,GCI4211,Pratique professionnelle GCI 11,3,Spécialité,GCI
+Ingénieur,5,1,GCI5101,Innovation GCI 1,3,Spécialité,GCI
+Ingénieur,5,1,GCI5102,Projet professionnel GCI 2,3,Spécialité,GCI
+Ingénieur,5,1,GCI5103,Fondamentaux GCI 3,4,Spécialité,GCI
+Ingénieur,5,1,GCI5104,Pratique professionnelle GCI 4,2,Spécialité,GCI
+Ingénieur,5,1,GCI5105,Projet professionnel GCI 5,3,Spécialité,GCI
+Ingénieur,5,1,GCI5106,Instrumentation GCI 6,4,Spécialité,GCI
+Ingénieur,5,1,GCI5107,Fondamentaux GCI 7,2,Spécialité,GCI
+Ingénieur,5,1,GCI5108,Innovation GCI 8,4,Spécialité,GCI
+Ingénieur,5,1,GCI5109,Innovation GCI 9,2,Spécialité,GCI
+Ingénieur,5,1,GCI5110,Simulation GCI 10,4,Spécialité,GCI
+Ingénieur,5,1,GCI5111,Instrumentation GCI 11,4,Spécialité,GCI
+Ingénieur,5,1,GCI5112,Optimisation GCI 12,4,Spécialité,GCI
+Ingénieur,5,2,GCI5201,Pratique professionnelle GCI 1,4,Spécialité,GCI
+Ingénieur,5,2,GCI5202,Contrôle qualité GCI 2,3,Spécialité,GCI
+Ingénieur,5,2,GCI5203,Normes et standards GCI 3,4,Spécialité,GCI
+Ingénieur,5,2,GCI5204,Optimisation GCI 4,4,Spécialité,GCI
+Ingénieur,5,2,GCI5205,Contrôle qualité GCI 5,3,Spécialité,GCI
+Ingénieur,5,2,GCI5206,Instrumentation GCI 6,4,Spécialité,GCI
+Ingénieur,5,2,GCI5207,Maintenance GCI 7,4,Spécialité,GCI
+Ingénieur,5,2,GCI5208,Innovation GCI 8,2,Spécialité,GCI
+Ingénieur,5,2,GCI5209,Fondamentaux GCI 9,3,Spécialité,GCI
+Ingénieur,5,2,GCI5210,Pratique professionnelle GCI 10,4,Spécialité,GCI
+Ingénieur,5,2,GCI5211,Instrumentation GCI 11,3,Spécialité,GCI

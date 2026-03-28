@@ -1,0 +1,76 @@
+ID_salle,batiment,type_salle,capacite,equipements,disponibilite_hebdo_heures
+AMPHI_01,Bâtiment C,Amphi,242,"Projecteur,Sono,Tableau,Micro",37
+AMPHI_02,Bâtiment C,Amphi,170,"Projecteur,Sono,Tableau,Micro",39
+AMPHI_03,Bâtiment C,Amphi,224,"Projecteur,Sono,Tableau,Micro",37
+AMPHI_04,Bâtiment C,Amphi,266,"Projecteur,Sono,Tableau,Micro",35
+AMPHI_05,Bâtiment B,Amphi,202,"Projecteur,Sono,Tableau,Micro",37
+AMPHI_06,Bâtiment B,Amphi,187,"Projecteur,Sono,Tableau,Micro",34
+AMPHI_07,Bâtiment B,Amphi,207,"Projecteur,Sono,Tableau,Micro",38
+SALLE_001,Bâtiment C,Salle cours,66,"Projecteur,Tableau",44
+SALLE_002,Bâtiment D,Salle cours,67,"Projecteur,Tableau",37
+SALLE_003,Bâtiment A,Salle cours,42,"Projecteur,Tableau",37
+SALLE_004,Bâtiment A,Salle cours,46,"Projecteur,Tableau",43
+SALLE_005,Bâtiment B,Salle cours,78,"Projecteur,Tableau",38
+SALLE_006,Bâtiment D,Salle cours,64,"Projecteur,Tableau",36
+SALLE_007,Bâtiment B,Salle cours,48,"Projecteur,Tableau",39
+SALLE_008,Bâtiment D,Salle cours,41,"Projecteur,Tableau",41
+SALLE_009,Bâtiment C,Salle cours,47,"Projecteur,Tableau",37
+SALLE_010,Bâtiment A,Salle cours,53,"Projecteur,Tableau",38
+SALLE_011,Bâtiment D,Salle cours,79,"Projecteur,Tableau",36
+SALLE_012,Bâtiment B,Salle cours,45,"Projecteur,Tableau",44
+SALLE_013,Bâtiment B,Salle cours,43,"Projecteur,Tableau",36
+SALLE_014,Bâtiment D,Salle cours,65,"Projecteur,Tableau",36
+SALLE_015,Bâtiment B,Salle cours,49,"Projecteur,Tableau",38
+SALLE_016,Bâtiment C,Salle cours,53,"Projecteur,Tableau",42
+SALLE_017,Bâtiment C,Salle cours,53,"Projecteur,Tableau",43
+SALLE_018,Bâtiment A,Salle cours,79,"Projecteur,Tableau",36
+SALLE_019,Bâtiment B,Salle cours,63,"Projecteur,Tableau",43
+SALLE_020,Bâtiment C,Salle cours,68,"Projecteur,Tableau",35
+SALLE_021,Bâtiment C,Salle cours,64,"Projecteur,Tableau",43
+SALLE_022,Bâtiment A,Salle cours,63,"Projecteur,Tableau",42
+SALLE_023,Bâtiment C,Salle cours,63,"Projecteur,Tableau",37
+SALLE_024,Bâtiment D,Salle cours,56,"Projecteur,Tableau",37
+SALLE_025,Bâtiment A,Salle cours,74,"Projecteur,Tableau",39
+SALLE_026,Bâtiment B,Salle cours,78,"Projecteur,Tableau",43
+SALLE_027,Bâtiment C,Salle cours,67,"Projecteur,Tableau",43
+SALLE_028,Bâtiment D,Salle cours,47,"Projecteur,Tableau",36
+SALLE_029,Bâtiment D,Salle cours,72,"Projecteur,Tableau",41
+SALLE_030,Bâtiment B,Salle cours,62,"Projecteur,Tableau",42
+SALLE_031,Bâtiment C,Salle cours,76,"Projecteur,Tableau",42
+SALLE_032,Bâtiment C,Salle cours,61,"Projecteur,Tableau",37
+SALLE_033,Bâtiment C,Salle cours,40,"Projecteur,Tableau",39
+SALLE_034,Bâtiment C,Salle cours,53,"Projecteur,Tableau",35
+SALLE_035,Bâtiment B,Salle cours,44,"Projecteur,Tableau",41
+SALLE_036,Bâtiment C,Salle cours,53,"Projecteur,Tableau",43
+SALLE_037,Bâtiment C,Salle cours,54,"Projecteur,Tableau",44
+SALLE_038,Bâtiment C,Salle cours,52,"Projecteur,Tableau",41
+SALLE_039,Bâtiment D,Salle cours,71,"Projecteur,Tableau",39
+SALLE_040,Bâtiment C,Salle cours,62,"Projecteur,Tableau",38
+SALLE_041,Bâtiment D,Salle cours,52,"Projecteur,Tableau",41
+SALLE_042,Bâtiment D,Salle cours,61,"Projecteur,Tableau",36
+SALLE_043,Bâtiment D,Salle cours,45,"Projecteur,Tableau",38
+SALLE_044,Bâtiment B,Salle cours,69,"Projecteur,Tableau",44
+SALLE_045,Bâtiment A,Salle cours,67,"Projecteur,Tableau",41
+SALLE_046,Bâtiment A,Salle cours,72,"Projecteur,Tableau",43
+LAB_GIT_53,Bâtiment GIT,Laboratoire,39,Lab Réseaux - Équipements spécialisés,28
+LAB_GIT_54,Bâtiment GIT,Laboratoire,22,Lab Programmation - Équipements spécialisés,26
+LAB_GIT_55,Bâtiment GIT,Laboratoire,25,Lab Sécurité - Équipements spécialisés,27
+LAB_GESI_56,Bâtiment GESI,Laboratoire,28,Lab Électronique - Équipements spécialisés,24
+LAB_GESI_57,Bâtiment GESI,Laboratoire,20,Lab Automatisme - Équipements spécialisés,22
+LAB_GESI_58,Bâtiment GESI,Laboratoire,29,Lab Énergie - Équipements spécialisés,27
+LAB_GCI_59,Bâtiment GCI,Laboratoire,34,Lab Matériaux - Équipements spécialisés,25
+LAB_GCI_60,Bâtiment GCI,Laboratoire,28,Lab Géotechnique - Équipements spécialisés,23
+LAB_GPR_61,Bâtiment GPR,Laboratoire,36,Lab Chimie - Équipements spécialisés,20
+LAB_GPR_62,Bâtiment GPR,Laboratoire,39,Lab Procédés - Équipements spécialisés,26
+LAB_GM_63,Bâtiment GM,Laboratoire,21,Atelier Mécanique - Équipements spécialisés,22
+LAB_GM_64,Bâtiment GM,Laboratoire,36,Lab Matériaux - Équipements spécialisés,24
+LAB_GP_65,Bâtiment GP,Laboratoire,36,Lab Physique - Équipements spécialisés,27
+LAB_GP_66,Bâtiment GP,Laboratoire,36,Lab Instrumentation - Équipements spécialisés,20
+LAB_GE_67,Bâtiment GE,Laboratoire,21,Lab Thermique - Équipements spécialisés,21
+LAB_GE_68,Bâtiment GE,Laboratoire,24,Lab Frigorifique - Équipements spécialisés,20
+LAB_GAM_69,Bâtiment GAM,Laboratoire,20,Atelier Auto - Équipements spécialisés,22
+LAB_GAM_70,Bâtiment GAM,Laboratoire,21,Lab Mécatronique - Équipements spécialisés,24
+LAB_GMP_71,Bâtiment GMP,Laboratoire,31,Lab Maritime - Équipements spécialisés,29
+LAB_GMP_72,Bâtiment GMP,Laboratoire,25,Atelier Naval - Équipements spécialisés,26
+LAB_QHSEI_73,Bâtiment QHSEI,Laboratoire,23,Lab Qualité - Équipements spécialisés,26
+LAB_QHSEI_74,Bâtiment QHSEI,Laboratoire,30,Lab Environnement - Équipements spécialisés,27

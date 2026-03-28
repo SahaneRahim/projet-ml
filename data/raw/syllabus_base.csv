@@ -1,0 +1,14 @@
+cursus,niveau,semestre,code_matiere,nom_matiere,credits,type,departement_specialise,heures_cm,heures_td,heures_tp
+Ingénieur,1,1,EPDTCO1012,Algebre generale,4,Tronc Commun,NA,20,15,10
+Ingénieur,1,1,EPDTCO1211,Electrostatique-Magnetostatique,4,Tronc Commun,NA,20,15,10
+Ingénieur,1,1,EPDTCO1412,Droit et entreprise,3,Tronc Commun,NA,20,15,10
+Ingénieur,1,1,EPDTCO1212,Chimie pour ingenieur 1,4,Tronc Commun,NA,20,15,10
+Ingénieur,1,1,EPDTCO1312,Introduction a l'algorithmique,4,Tronc Commun,NA,20,15,10
+Ingénieur,1,1,EPDTCO1513,Communication et medias,2,Tronc Commun,NA,20,15,10
+Ingénieur,1,1,EPDTCO1011,Analyse reelle 1,4,Tronc Commun,NA,20,15,10
+Ingénieur,1,1,EPDTCO1111,Mécanique du point,4,Tronc Commun,NA,20,15,10
+Ingénieur,1,1,EPDTCO1112,Optique géometrique,3,Tronc Commun,NA,20,15,10
+Ingénieur,1,1,EPDTCO1311,Géometrie descriptive,3,Tronc Commun,NA,20,15,10
+Ingénieur,1,1,EPDTCO1411,Ethique et morale,2,Tronc Commun,NA,20,15,10
+Ingénieur,1,1,EPDTCO1512,Langue française 1,2,Tronc Commun,NA,20,15,10
+Ingénieur,1,1,EPDTCO1511,Langue anglaise 1,2,Tronc Commun,NA,20,15,10

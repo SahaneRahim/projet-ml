@@ -1,0 +1,192 @@
+ID_encadreur,grade,departement,specialite,nb_heures_max_semestre,nb_cours_enseignes
+ENC_0001,Maître Assistant,GIT,Spécialité GIT 1,140,2
+ENC_0002,Maître de Conférences,GIT,Spécialité GIT 2,120,5
+ENC_0003,Maître de Conférences,GIT,Spécialité GIT 3,120,2
+ENC_0004,Maître de Conférences,GIT,Spécialité GIT 4,120,5
+ENC_0005,Maître Assistant,GIT,Spécialité GIT 5,140,4
+ENC_0006,Maître Assistant,GIT,Spécialité GIT 6,140,5
+ENC_0007,Maître Assistant,GIT,Spécialité GIT 7,140,5
+ENC_0008,Maître Assistant,GIT,Spécialité GIT 8,140,3
+ENC_0009,Maître de Conférences,GIT,Spécialité GIT 9,120,3
+ENC_0010,Maître Assistant,GIT,Spécialité GIT 10,140,3
+ENC_0011,Maître de Conférences,GIT,Spécialité GIT 11,120,3
+ENC_0012,Assistant,GIT,Spécialité GIT 12,150,4
+ENC_0013,Maître Assistant,GIT,Spécialité GIT 13,140,3
+ENC_0014,Maître Assistant,GIT,Spécialité GIT 14,140,4
+ENC_0015,Maître Assistant,GIT,Spécialité GIT 15,140,2
+ENC_0016,Maître de Conférences,GIT,Spécialité GIT 16,120,5
+ENC_0017,Maître de Conférences,GIT,Spécialité GIT 17,120,4
+ENC_0018,Professeur,GESI,Spécialité GESI 1,100,5
+ENC_0019,Assistant,GESI,Spécialité GESI 2,150,2
+ENC_0020,Maître de Conférences,GESI,Spécialité GESI 3,120,3
+ENC_0021,Maître de Conférences,GESI,Spécialité GESI 4,120,2
+ENC_0022,Assistant,GESI,Spécialité GESI 5,150,2
+ENC_0023,Maître de Conférences,GESI,Spécialité GESI 6,120,2
+ENC_0024,Maître Assistant,GESI,Spécialité GESI 7,140,5
+ENC_0025,Assistant,GESI,Spécialité GESI 8,150,4
+ENC_0026,Maître de Conférences,GESI,Spécialité GESI 9,120,5
+ENC_0027,Assistant,GESI,Spécialité GESI 10,150,5
+ENC_0028,Maître Assistant,GESI,Spécialité GESI 11,140,3
+ENC_0029,Maître Assistant,GESI,Spécialité GESI 12,140,4
+ENC_0030,Assistant,GESI,Spécialité GESI 13,150,4
+ENC_0031,Maître Assistant,GESI,Spécialité GESI 14,140,5
+ENC_0032,Maître de Conférences,GESI,Spécialité GESI 15,120,4
+ENC_0033,Maître de Conférences,QHSEI,Spécialité QHSEI 1,120,4
+ENC_0034,Maître Assistant,QHSEI,Spécialité QHSEI 2,140,3
+ENC_0035,Maître de Conférences,QHSEI,Spécialité QHSEI 3,120,5
+ENC_0036,Maître Assistant,QHSEI,Spécialité QHSEI 4,140,4
+ENC_0037,Maître Assistant,QHSEI,Spécialité QHSEI 5,140,4
+ENC_0038,Maître de Conférences,QHSEI,Spécialité QHSEI 6,120,4
+ENC_0039,Maître de Conférences,QHSEI,Spécialité QHSEI 7,120,3
+ENC_0040,Assistant,QHSEI,Spécialité QHSEI 8,150,2
+ENC_0041,Professeur,QHSEI,Spécialité QHSEI 9,100,4
+ENC_0042,Maître Assistant,QHSEI,Spécialité QHSEI 10,140,2
+ENC_0043,Maître de Conférences,QHSEI,Spécialité QHSEI 11,120,5
+ENC_0044,Maître Assistant,QHSEI,Spécialité QHSEI 12,140,5
+ENC_0045,Professeur,QHSEI,Spécialité QHSEI 13,100,4
+ENC_0046,Maître de Conférences,QHSEI,Spécialité QHSEI 14,120,5
+ENC_0047,Maître Assistant,QHSEI,Spécialité QHSEI 15,140,5
+ENC_0048,Maître Assistant,QHSEI,Spécialité QHSEI 16,140,3
+ENC_0049,Maître de Conférences,QHSEI,Spécialité QHSEI 17,120,3
+ENC_0050,Maître Assistant,QHSEI,Spécialité QHSEI 18,140,2
+ENC_0051,Assistant,QHSEI,Spécialité QHSEI 19,150,3
+ENC_0052,Professeur,QHSEI,Spécialité QHSEI 20,100,5
+ENC_0053,Assistant,GAM,Spécialité GAM 1,150,3
+ENC_0054,Maître Assistant,GAM,Spécialité GAM 2,140,2
+ENC_0055,Maître Assistant,GAM,Spécialité GAM 3,140,2
+ENC_0056,Maître de Conférences,GAM,Spécialité GAM 4,120,5
+ENC_0057,Maître Assistant,GAM,Spécialité GAM 5,140,5
+ENC_0058,Assistant,GAM,Spécialité GAM 6,150,5
+ENC_0059,Maître Assistant,GAM,Spécialité GAM 7,140,4
+ENC_0060,Maître Assistant,GAM,Spécialité GAM 8,140,5
+ENC_0061,Maître Assistant,GAM,Spécialité GAM 9,140,2
+ENC_0062,Assistant,GAM,Spécialité GAM 10,150,3
+ENC_0063,Maître de Conférences,GAM,Spécialité GAM 11,120,2
+ENC_0064,Maître de Conférences,GAM,Spécialité GAM 12,120,4
+ENC_0065,Maître de Conférences,GAM,Spécialité GAM 13,120,4
+ENC_0066,Maître de Conférences,GAM,Spécialité GAM 14,120,3
+ENC_0067,Assistant,GAM,Spécialité GAM 15,150,4
+ENC_0068,Maître de Conférences,GAM,Spécialité GAM 16,120,5
+ENC_0069,Maître de Conférences,GAM,Spécialité GAM 17,120,3
+ENC_0070,Assistant,GAM,Spécialité GAM 18,150,4
+ENC_0071,Maître de Conférences,GAM,Spécialité GAM 19,120,3
+ENC_0072,Professeur,GAM,Spécialité GAM 20,100,2
+ENC_0073,Maître Assistant,GAM,Spécialité GAM 21,140,2
+ENC_0074,Maître Assistant,GAM,Spécialité GAM 22,140,2
+ENC_0075,Maître Assistant,GAM,Spécialité GAM 23,140,4
+ENC_0076,Maître de Conférences,GAM,Spécialité GAM 24,120,2
+ENC_0077,Professeur,GMP,Spécialité GMP 1,100,3
+ENC_0078,Maître de Conférences,GMP,Spécialité GMP 2,120,2
+ENC_0079,Professeur,GMP,Spécialité GMP 3,100,2
+ENC_0080,Professeur,GMP,Spécialité GMP 4,100,2
+ENC_0081,Professeur,GMP,Spécialité GMP 5,100,3
+ENC_0082,Assistant,GMP,Spécialité GMP 6,150,5
+ENC_0083,Maître de Conférences,GMP,Spécialité GMP 7,120,5
+ENC_0084,Professeur,GMP,Spécialité GMP 8,100,5
+ENC_0085,Assistant,GMP,Spécialité GMP 9,150,5
+ENC_0086,Maître de Conférences,GMP,Spécialité GMP 10,120,3
+ENC_0087,Maître Assistant,GMP,Spécialité GMP 11,140,3
+ENC_0088,Maître Assistant,GMP,Spécialité GMP 12,140,2
+ENC_0089,Assistant,GMP,Spécialité GMP 13,150,5
+ENC_0090,Maître de Conférences,GMP,Spécialité GMP 14,120,3
+ENC_0091,Assistant,GMP,Spécialité GMP 15,150,5
+ENC_0092,Assistant,GMP,Spécialité GMP 16,150,2
+ENC_0093,Maître Assistant,GMP,Spécialité GMP 17,140,5
+ENC_0094,Professeur,GMP,Spécialité GMP 18,100,4
+ENC_0095,Assistant,GMP,Spécialité GMP 19,150,5
+ENC_0096,Maître Assistant,GMP,Spécialité GMP 20,140,4
+ENC_0097,Assistant,GMP,Spécialité GMP 21,150,5
+ENC_0098,Maître Assistant,GPR,Spécialité GPR 1,140,2
+ENC_0099,Maître Assistant,GPR,Spécialité GPR 2,140,4
+ENC_0100,Assistant,GPR,Spécialité GPR 3,150,5
+ENC_0101,Maître de Conférences,GPR,Spécialité GPR 4,120,2
+ENC_0102,Maître Assistant,GPR,Spécialité GPR 5,140,4
+ENC_0103,Maître de Conférences,GPR,Spécialité GPR 6,120,2
+ENC_0104,Maître de Conférences,GPR,Spécialité GPR 7,120,3
+ENC_0105,Professeur,GPR,Spécialité GPR 8,100,4
+ENC_0106,Maître Assistant,GPR,Spécialité GPR 9,140,4
+ENC_0107,Professeur,GPR,Spécialité GPR 10,100,5
+ENC_0108,Maître de Conférences,GPR,Spécialité GPR 11,120,3
+ENC_0109,Professeur,GPR,Spécialité GPR 12,100,3
+ENC_0110,Maître de Conférences,GPR,Spécialité GPR 13,120,4
+ENC_0111,Professeur,GPR,Spécialité GPR 14,100,2
+ENC_0112,Maître de Conférences,GPR,Spécialité GPR 15,120,4
+ENC_0113,Assistant,GPR,Spécialité GPR 16,150,5
+ENC_0114,Assistant,GE,Spécialité GE 1,150,2
+ENC_0115,Maître Assistant,GE,Spécialité GE 2,140,2
+ENC_0116,Maître Assistant,GE,Spécialité GE 3,140,5
+ENC_0117,Maître Assistant,GE,Spécialité GE 4,140,4
+ENC_0118,Maître de Conférences,GE,Spécialité GE 5,120,3
+ENC_0119,Maître de Conférences,GE,Spécialité GE 6,120,5
+ENC_0120,Maître de Conférences,GE,Spécialité GE 7,120,3
+ENC_0121,Maître Assistant,GE,Spécialité GE 8,140,5
+ENC_0122,Maître de Conférences,GE,Spécialité GE 9,120,2
+ENC_0123,Maître Assistant,GE,Spécialité GE 10,140,4
+ENC_0124,Professeur,GE,Spécialité GE 11,100,2
+ENC_0125,Maître Assistant,GE,Spécialité GE 12,140,5
+ENC_0126,Assistant,GE,Spécialité GE 13,150,3
+ENC_0127,Maître de Conférences,GE,Spécialité GE 14,120,4
+ENC_0128,Maître de Conférences,GE,Spécialité GE 15,120,5
+ENC_0129,Assistant,GE,Spécialité GE 16,150,4
+ENC_0130,Professeur,GE,Spécialité GE 17,100,4
+ENC_0131,Assistant,GE,Spécialité GE 18,150,4
+ENC_0132,Assistant,GE,Spécialité GE 19,150,4
+ENC_0133,Maître Assistant,GE,Spécialité GE 20,140,5
+ENC_0134,Maître de Conférences,GE,Spécialité GE 21,120,4
+ENC_0135,Maître Assistant,GE,Spécialité GE 22,140,5
+ENC_0136,Maître Assistant,GE,Spécialité GE 23,140,5
+ENC_0137,Maître Assistant,GM,Spécialité GM 1,140,2
+ENC_0138,Professeur,GM,Spécialité GM 2,100,2
+ENC_0139,Maître Assistant,GM,Spécialité GM 3,140,4
+ENC_0140,Assistant,GM,Spécialité GM 4,150,3
+ENC_0141,Maître de Conférences,GM,Spécialité GM 5,120,4
+ENC_0142,Maître Assistant,GM,Spécialité GM 6,140,4
+ENC_0143,Professeur,GM,Spécialité GM 7,100,5
+ENC_0144,Maître Assistant,GM,Spécialité GM 8,140,3
+ENC_0145,Maître Assistant,GM,Spécialité GM 9,140,2
+ENC_0146,Assistant,GM,Spécialité GM 10,150,3
+ENC_0147,Maître Assistant,GM,Spécialité GM 11,140,3
+ENC_0148,Maître de Conférences,GM,Spécialité GM 12,120,4
+ENC_0149,Maître Assistant,GM,Spécialité GM 13,140,2
+ENC_0150,Maître Assistant,GM,Spécialité GM 14,140,3
+ENC_0151,Assistant,GM,Spécialité GM 15,150,5
+ENC_0152,Assistant,GM,Spécialité GM 16,150,3
+ENC_0153,Assistant,GM,Spécialité GM 17,150,4
+ENC_0154,Assistant,GM,Spécialité GM 18,150,2
+ENC_0155,Maître Assistant,GM,Spécialité GM 19,140,3
+ENC_0156,Maître Assistant,GP,Spécialité GP 1,140,3
+ENC_0157,Maître Assistant,GP,Spécialité GP 2,140,3
+ENC_0158,Assistant,GP,Spécialité GP 3,150,4
+ENC_0159,Maître de Conférences,GP,Spécialité GP 4,120,2
+ENC_0160,Professeur,GP,Spécialité GP 5,100,5
+ENC_0161,Maître Assistant,GP,Spécialité GP 6,140,5
+ENC_0162,Professeur,GP,Spécialité GP 7,100,2
+ENC_0163,Assistant,GP,Spécialité GP 8,150,4
+ENC_0164,Maître Assistant,GP,Spécialité GP 9,140,2
+ENC_0165,Maître de Conférences,GP,Spécialité GP 10,120,2
+ENC_0166,Maître de Conférences,GP,Spécialité GP 11,120,2
+ENC_0167,Professeur,GP,Spécialité GP 12,100,2
+ENC_0168,Maître de Conférences,GP,Spécialité GP 13,120,3
+ENC_0169,Assistant,GP,Spécialité GP 14,150,2
+ENC_0170,Assistant,GP,Spécialité GP 15,150,2
+ENC_0171,Maître de Conférences,GP,Spécialité GP 16,120,5
+ENC_0172,Maître Assistant,GP,Spécialité GP 17,140,4
+ENC_0173,Maître de Conférences,GCI,Spécialité GCI 1,120,4
+ENC_0174,Assistant,GCI,Spécialité GCI 2,150,3
+ENC_0175,Maître de Conférences,GCI,Spécialité GCI 3,120,2
+ENC_0176,Maître Assistant,GCI,Spécialité GCI 4,140,4
+ENC_0177,Assistant,GCI,Spécialité GCI 5,150,3
+ENC_0178,Maître Assistant,GCI,Spécialité GCI 6,140,5
+ENC_0179,Maître Assistant,GCI,Spécialité GCI 7,140,4
+ENC_0180,Maître de Conférences,GCI,Spécialité GCI 8,120,5
+ENC_0181,Professeur,GCI,Spécialité GCI 9,100,3
+ENC_0182,Maître Assistant,GCI,Spécialité GCI 10,140,5
+ENC_0183,Maître de Conférences,GCI,Spécialité GCI 11,120,3
+ENC_0184,Maître de Conférences,GCI,Spécialité GCI 12,120,3
+ENC_0185,Maître de Conférences,GCI,Spécialité GCI 13,120,5
+ENC_0186,Maître Assistant,GCI,Spécialité GCI 14,140,5
+ENC_0187,Maître de Conférences,GCI,Spécialité GCI 15,120,5
+ENC_0188,Assistant,GCI,Spécialité GCI 16,150,3
+ENC_0189,Professeur,GCI,Spécialité GCI 17,100,2
+ENC_0190,Maître de Conférences,GCI,Spécialité GCI 18,120,5
+ENC_0191,Maître Assistant,GCI,Spécialité GCI 19,140,5
