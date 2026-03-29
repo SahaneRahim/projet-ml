@@ -1,46 +1,34 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-.env
-venv/
-.venv/
-env/
-.env/
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# VS Code
-.vscode/
-
-# Qodo
-.qodo/
-
-# Fichiers exclus du projet (à la demande de l'utilisateur)
+# Fichiers de présentation/soutenance (exclus du repo)
 FAQ_QUESTIONS_REPONSES.md
 FICHE_LECTURE_PRESENTATION.md
 generate_powerpoint.py
 generate_rapport_pdf.py
 
-# Autres fichiers qui ne sont potentiellement pas utiles à pusher mais c'est optionnel
-# PRESENTATION_ML_ENSPD.pptx  <-- I will leave it up to the user, they didn't ask to exclude it, it's the final result.
-# projet sdia ML.pdf <-- Requirements PDF, also keeping it unless told otherwise.
+# Fichier PowerPoint généré
+PRESENTATION_ML_ENSPD.pptx
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
